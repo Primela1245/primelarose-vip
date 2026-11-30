@@ -5,6 +5,7 @@ import json
 import html
 import shutil
 import subprocess
+from datetime import datetime
 from PIL import Image
 
 ROOT = r"C:\Users\prime\.gemini\antigravity\scratch\primelarose-vip"
@@ -287,6 +288,7 @@ def xml_esc(s: str) -> str:
     )
 
 
+now_iso = datetime.now().strftime("%Y-%m-%dT%H:%M:%S-08:00")
 total_sm_images = 0
 sm_lines = [
     '<?xml version="1.0" encoding="UTF-8"?>',
@@ -295,7 +297,7 @@ sm_lines = [
     '        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">',
     "  <url>",
     "    <loc>https://primelarose.com/</loc>",
-    "    <lastmod>2026-11-28T12:25:00-08:00</lastmod>",
+    f"    <lastmod>{now_iso}</lastmod>",
     "    <changefreq>daily</changefreq>",
     "    <priority>1.0</priority>",
 ]
@@ -315,7 +317,7 @@ sm_lines.extend(
         "  </url>",
         "  <url>",
         "    <loc>https://primelarose.com/blog/</loc>",
-        "    <lastmod>2026-11-28T12:25:00-08:00</lastmod>",
+        f"    <lastmod>{now_iso}</lastmod>",
         "    <changefreq>daily</changefreq>",
         "    <priority>0.9</priority>",
         "  </url>",
@@ -359,4 +361,4 @@ for e in sitemap_entries:
 
 sm_lines.append("</urlset>\n")
 open("sitemap.xml", "w", encoding="utf-8").write("\n".join(sm_lines))
-print(f"[SITEMAP] Updated sitemap.xml with 296 URLs, {total_sm_images} <image:loc> entries, and {len(sitemap_entries)} <video:video> entries.")
+print(f"[SITEMAP] Updated sitemap.xml with {len(sitemap_entries) + 2} URLs, {total_sm_images} <image:loc> entries, and {len(sitemap_entries)} <video:video> entries.")
