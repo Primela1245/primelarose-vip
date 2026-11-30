@@ -1,0 +1,22 @@
+name: Primela Rose TikTok Cooldown & Urgent Domain Watchdog (@Primela_Rose_Bot)
+
+on:
+  schedule:
+    # Runs every day at 18:00 UTC (10:00 AM PST) in the cloud even when laptop is off
+    - cron: '0 18 * * *'
+  workflow_dispatch:
+
+jobs:
+  tiktok-cooldown-and-domain-watchdog:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run TikTok 14-Day Cooldown & Golden Meta Reminder Check
+        run: python scripts/send_tiktok_reminder_telegram.py daily_check
