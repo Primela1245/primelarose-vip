@@ -35,9 +35,9 @@ BLUESKY_HOOKS = [
 ]
 
 TUMBLR_HOOKS = [
-    "Be honest… rate this 4K lookbook portrait 1–10 🌸✨ Full uncropped 4K lookbook & 60fps video reel: {blog_url} 💗",
+    "{clean_topic}, manhua lashes & cute metallic braces smile 🌸✨ Full uncropped 4K lookbook & 60fps reel: {blog_url} 💗",
 ]
-TUMBLR_TAGS = ["douyin", "ulzzang", "cosplay", "abg", "qipao", "kawaii", "primelarose"]
+TUMBLR_TAGS = ["primelarose", "douyin", "cosplay", "abg", "asian"]
 
 DEVIANTART_DESCRIPTION_TEMPLATE = (
     "Would you date an Asian cosplay girl with metallic braces? 🌸✨ "
@@ -66,7 +66,7 @@ def get_daily_social_package(day_num: int, clean_topic: str, blog_url: str) -> d
         "instagram": INSTAGRAM_REEL_HOOKS[day_num % len(INSTAGRAM_REEL_HOOKS)],
         "threads": THREADS_HOOKS[day_num % len(THREADS_HOOKS)],
         "bluesky": BLUESKY_HOOKS[day_num % len(BLUESKY_HOOKS)].format(blog_url=blog_url),
-        "tumblr_caption": TUMBLR_HOOKS[day_num % len(TUMBLR_HOOKS)].format(blog_url=blog_url),
+        "tumblr_caption": TUMBLR_HOOKS[day_num % len(TUMBLR_HOOKS)].format(clean_topic=clean_topic.lower(), blog_url=blog_url),
         "tumblr_tags": TUMBLR_TAGS,
         "deviantart_desc": DEVIANTART_DESCRIPTION_TEMPLATE.format(blog_url=blog_url),
         "deviantart_tags": DEVIANTART_TAGS,
