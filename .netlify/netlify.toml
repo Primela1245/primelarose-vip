@@ -1,4 +1,5 @@
 headersOrigin = "config"
+redirectsOrigin = "config"
 plugins = []
 
 [functions]
@@ -776,6 +777,30 @@ force = true
 [[redirects]]
 from = "/blog/bocchi-the-rock-cosplay-ai-generated-girl-corrido-onichan-infinitetalk-lip-sync-guide"
 to = "/blog/bocchi-the-rock-cosplay-girl-hitori-gotoh-onii-chan-corrido-ai-waifu/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/blog/milla-sofia-vs-primela-rose-realistic-virtual-model-2026/*"
+to = "/blog/milla-sofia-vs-primela-rose-4k-virtual-models-2026/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/blog/milla-sofia-vs-primela-rose-realistic-virtual-model-2026"
+to = "/blog/milla-sofia-vs-primela-rose-4k-virtual-models-2026/"
 status = 301.0
 force = true
 
