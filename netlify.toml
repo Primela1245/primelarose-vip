@@ -16,3 +16,15 @@
     Cache-Control = "public, max-age=31536000, immutable"
     X-Robots-Tag = "index, follow, max-image-preview:large, max-video-preview:-1"
     Access-Control-Allow-Origin = "*"
+
+[[redirects]]
+  from = "/blog/milla-sofia-vs-primela-rose-realistic-virtual-model-2026/*"
+  to = "/blog/milla-sofia-vs-primela-rose-4k-virtual-models-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/milla-sofia-vs-primela-rose-realistic-virtual-model-2026"
+  to = "/blog/milla-sofia-vs-primela-rose-4k-virtual-models-2026/"
+  status = 301
+  force = true
