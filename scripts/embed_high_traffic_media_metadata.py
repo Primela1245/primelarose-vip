@@ -103,6 +103,9 @@ for idx, b_path in enumerate(blogs):
     curr_disk = m_curr_img.group(1).lstrip("/") if m_curr_img else old_slug_disk
     if not os.path.exists(curr_disk):
         curr_disk = old_slug_disk
+    if not os.path.exists(curr_disk):
+        m_p_fb = re.search(r'poster="https://primelarose\.com(/assets/media/[^"]+)"', txt)
+        curr_disk = m_p_fb.group(1).lstrip("/") if (m_p_fb and os.path.exists(m_p_fb.group(1).lstrip("/"))) else "assets/avatar.jpg"
 
     # Write high-traffic keyword JPEG with embedded binary EXIF metadata
     exif_bytes = build_exif_bytes(h1_text, kw_text, desc_text)
@@ -189,11 +192,12 @@ for idx, b_path in enumerate(blogs):
                 data["caption"] = f"{h1_text} — Full-Body 4K Portrait of Primela Rose (@primelarose)"
                 data["description"] = desc_text
             elif t == "BlogPosting":
-                data["image"] = [new_abs_img, abs_poster]
+                data["image"] = [new_abs_img] if 'data-page-type=' in txt[:300] else [new_abs_img, abs_poster]
                 data["headline"] = h1_text
                 data["description"] = desc_text
                 data["keywords"] = kw_text
             elif t == "VideoObject":
+                data.pop("embedUrl", None)
                 data["name"] = h1_text
                 data["description"] = desc_text
         parsed_blocks.append(data)
@@ -214,10 +218,12 @@ for idx, b_path in enumerate(blogs):
         if "avatar.jpg" not in s_clean and s_clean not in page_imgs:
             page_imgs.append(s_clean)
 
+    has_video = ("<video" in txt) and ('data-page-type="web-ai"' not in txt) and ('data-page-type="image-lookbook"' not in txt) and ('data-page-type="news-discover"' not in txt)
     sitemap_entries.append(
         {
             "loc": page_url,
-            "lastmod": "2026-11-28T12:25:00-08:00",
+            "lastmod": datetime.now().strftime("%Y-%m-%dT%H:%M:%S-08:00"),
+            "has_video": has_video,
             "thumb": abs_poster,
             "title": h1_text,
             "desc": desc_text,
@@ -324,6 +330,7 @@ sm_lines.extend(
     ]
 )
 
+total_sm_videos = 0
 for e in sitemap_entries:
     sm_lines.extend(
         [
@@ -344,21 +351,24 @@ for e in sitemap_entries:
         )
         total_sm_images += 1
 
-    sm_lines.extend(
-        [
-            "    <video:video>",
-            f"      <video:thumbnail_loc>{xml_esc(e['thumb'])}</video:thumbnail_loc>",
-            f"      <video:title>{xml_esc(e['title'])}</video:title>",
-            f"      <video:description>{xml_esc(e['desc'])}</video:description>",
-            f"      <video:content_loc>{xml_esc(e['content_loc'])}</video:content_loc>",
-            "      <video:duration>8</video:duration>",
-            f"      <video:publication_date>{xml_esc(e['pub_date'])}</video:publication_date>",
-            "      <video:family_friendly>yes</video:family_friendly>",
-            "    </video:video>",
-            "  </url>",
-        ]
-    )
+    if e.get("has_video") and e.get("content_loc"):
+        sm_lines.extend(
+            [
+                "    <video:video>",
+                f"      <video:thumbnail_loc>{xml_esc(e['thumb'])}</video:thumbnail_loc>",
+                f"      <video:title>{xml_esc(e['title'])}</video:title>",
+                f"      <video:description>{xml_esc(e['desc'])}</video:description>",
+                f"      <video:content_loc>{xml_esc(e['content_loc'])}</video:content_loc>",
+                "      <video:duration>8</video:duration>",
+                f"      <video:publication_date>{xml_esc(e['pub_date'])}</video:publication_date>",
+                "      <video:family_friendly>yes</video:family_friendly>",
+                "    </video:video>",
+            ]
+        )
+        total_sm_videos += 1
+
+    sm_lines.append("  </url>")
 
 sm_lines.append("</urlset>\n")
 open("sitemap.xml", "w", encoding="utf-8").write("\n".join(sm_lines))
-print(f"[SITEMAP] Updated sitemap.xml with {len(sitemap_entries) + 2} URLs, {total_sm_images} <image:loc> entries, and {len(sitemap_entries)} <video:video> entries.")
+print(f"[SITEMAP] Updated sitemap.xml with {len(sitemap_entries) + 2} URLs, {total_sm_images} <image:loc> entries, and {total_sm_videos} <video:video> entries.")

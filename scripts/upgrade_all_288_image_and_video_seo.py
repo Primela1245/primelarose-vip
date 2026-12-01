@@ -207,6 +207,8 @@ for idx, b_path in enumerate(blogs):
     rel_poster = poster_map.get(rel_mp4, "/assets/avatar.jpg")
     abs_poster = f"https://primelarose.com{rel_poster}"
 
+    if "data-page-type=" in txt[:600]:
+        continue
     # Find best existing content image on the page (if not already overused)
     pos_h1 = txt.find("</h1>")
     art_part = txt[pos_h1:] if pos_h1 != -1 else txt
