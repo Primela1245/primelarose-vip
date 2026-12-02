@@ -132,15 +132,19 @@ def main():
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
 {chr(10).join(cards_html)}
       </div>
-      <details id="all-guides-crawl-directory" class="glass-card rounded-3xl p-5 sm:p-6 border border-white/15">
-        <summary class="cursor-pointer font-display font-extrabold text-sm sm:text-base text-rose-300 hover:text-white transition flex items-center justify-between">
-          <span>📚 Complete 2026 AI Model, Singer, Cosplay &amp; Fanvue 4K Guide Directory (All {len(ordered_posts)} Verified Articles)</span>
-          <span class="text-xs px-3 py-1 rounded-full bg-rose-500/20 border border-rose-500/30 text-rose-200">Click to Expand All {len(ordered_posts)} Guides ↓</span>
-        </summary>
-        <div class="mt-4 pt-4 border-t border-white/10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
-{chr(10).join(all_directory_links)}
+      <div class="glass-card rounded-3xl p-5 sm:p-6 border border-white/15 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div>
+          <p class="font-display font-extrabold text-sm sm:text-base text-white">📚 Browse the Complete {len(ordered_posts)}-Page 5-Surface Archive</p>
+          <p class="text-xs text-gray-400 mt-0.5">Filter by Web &amp; AI Rankings, Uncropped 4K Lookbooks, Dedicated 60fps Video Watch Pages, or 2026 Creator News.</p>
         </div>
-      </details>
+        <div class="flex flex-wrap items-center gap-2 text-xs font-extrabold">
+          <a href="/blog/?surface=web-ai" class="px-3.5 py-2 rounded-full bg-white/5 hover:bg-rose-500/20 border border-white/15 text-gray-200 hover:text-white transition">🌐 Web &amp; AI</a>
+          <a href="/blog/?surface=image-lookbook" class="px-3.5 py-2 rounded-full bg-white/5 hover:bg-emerald-500/20 border border-white/15 text-gray-200 hover:text-white transition">📸 4K Lookbooks</a>
+          <a href="/blog/?surface=video-watch" class="px-3.5 py-2 rounded-full bg-white/5 hover:bg-purple-500/20 border border-white/15 text-gray-200 hover:text-white transition">🎬 Video Watch</a>
+          <a href="/blog/?surface=news-discover" class="px-3.5 py-2 rounded-full bg-white/5 hover:bg-sky-500/20 border border-white/15 text-gray-200 hover:text-white transition">📰 2026 News</a>
+          <a href="/about/" class="px-3.5 py-2 rounded-full bg-rose-500/20 hover:bg-rose-500/35 border border-rose-500/40 text-rose-200 transition">✨ Official Bio</a>
+        </div>
+      </div>
     </section>
     <!-- END_LATEST_DAILY_GUIDES -->"""
 
