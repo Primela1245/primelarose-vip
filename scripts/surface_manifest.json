@@ -1,9 +1,9 @@
 {
   "counts": {
-    "news-discover": 6,
-    "web-ai": 63,
-    "video-watch": 115,
-    "image-lookbook": 128
+    "web-ai": 65,
+    "image-lookbook": 129,
+    "video-watch": 117,
+    "news-discover": 7
   },
   "mp4_to_watch_slug": {
     "/assets/media/day28/primela-rose-ai-singing-girl-im-back-hello-kitty-sanrio-bedroom-pink-heart-mic-coquette-bow-top.mp4": "ai-singing-girl-im-back-hello-kitty-sanrio-bedroom-pink-heart-mic-coquette-bow-top",
@@ -120,7 +120,9 @@
     "/assets/media/day26/primela-rose-ai-douyin-girlfriend-fairy-light-polaroid-bedroom-hand-on-chin-pink-floral-bow-top-reel.mp4": "tiktok-ai-girl-video-douyin-braces-girlfriend-smile-831582",
     "/assets/media/day39/primela-rose-ai-girl-photo-full-body-vs-cropped-selfies-4k-2026-reel.mp4": "tiktok-ai-girl-video-douyin-braces-smile-full-body-535454",
     "/assets/media/day37/primela-rose-best-douyin-ai-girls-chinese-qipao-4k-2026-reel.mp4": "tiktok-ai-girl-video-douyin-qipao-manhua-lashes-braces-611998",
-    "/assets/media/day9/primela-rose-abg-ai-generated-girl-motion-reel-2.mp4": "tiktok-ai-girl-video-viral-primelarose-tiktok-motion-reel-abg-458270"
+    "/assets/media/day9/primela-rose-abg-ai-generated-girl-motion-reel-2.mp4": "tiktok-ai-girl-video-viral-primelarose-tiktok-motion-reel-abg-458270",
+    "/assets/media/day52/primela-rose-grok-15-second-ai-girl-60fps-motion-watch-page-154-reel.mp4": "grok-15-second-ai-girl-60fps-motion-watch-page-154",
+    "/assets/media/day52/primela-rose-east-asian-douyin-abg-60fps-reel-watch-page-155-reel.mp4": "east-asian-douyin-abg-60fps-reel-watch-page-155"
   },
   "pages": {
     "100-full-body-4k-lookbook-girls-milestone-2026": {
@@ -175,7 +177,7 @@
       "surface": "video-watch",
       "mp4": "/assets/media/day1/primela-rose-ai-japanese-korean-chinese-girl-model.mp4",
       "poster": "/assets/media/day1/primela-rose-ai-japanese-korean-chinese-girl-model.poster.jpg",
-      "title": "#1 AI Asian Girl, AI Japanese Girl & AI Chinese Model [2026 Official 4K Lookbook] \u2014 Primela Rose"
+      "title": "#1 AI Asian Girl, AI Japanese Girl & AI Chinese Model [2026 Official 4K Lookbook] — Primela Rose"
     },
     "ai-asian-girl-luxury-marble-bathroom-cream-baby-tee-athleisure-leggings-hime-bangs-reel": {
       "surface": "video-watch",
@@ -307,7 +309,7 @@
       "surface": "video-watch",
       "mp4": "/assets/media/day10/primela-rose-ai-generated-girl-harley-quinn-daddys-lil-devil-cosplay-reel.mp4",
       "poster": "/assets/media/day10/primela-rose-ai-generated-girl-harley-quinn-daddys-lil-devil-cosplay-reel.poster.jpg",
-      "title": "Harley Quinn \"Daddy\u2019s Lil Devil\" Cosplay Video [60fps HD] \u2014 Pink & Blue Pigtails Lookbook"
+      "title": "Harley Quinn \"Daddy’s Lil Devil\" Cosplay Video [60fps HD] — Pink & Blue Pigtails Lookbook"
     },
     "ai-generated-girl-harley-quinn-jokers-property-jacket-fishnet-boots-reel": {
       "surface": "video-watch",
@@ -331,7 +333,7 @@
       "surface": "video-watch",
       "mp4": "/assets/media/day11/primela-rose-ai-generated-girl-magenta-demon-horn-succubus-idol-japanese-singer.mp4",
       "poster": "/assets/media/day11/primela-rose-ai-generated-girl-magenta-demon-horn-succubus-idol-japanese-singer.poster.jpg",
-      "title": "Demon-Horn Succubus Anime Idol Cosplay & Bilingual Japanese Pop Vocal Video (\"I\u2019m So Cute Baby\")"
+      "title": "Demon-Horn Succubus Anime Idol Cosplay & Bilingual Japanese Pop Vocal Video (\"I’m So Cute Baby\")"
     },
     "ai-generated-girl-pics-full-body-golden-eyes-kuromi-desk-white-fishnets-4k-lookbook": {
       "surface": "image-lookbook",
@@ -379,7 +381,7 @@
       "surface": "video-watch",
       "mp4": "/assets/media/day13/primela-rose-ai-generated-girl-red-black-kunoichi-dragon-ninja-dual-katana-studio-reel.mp4",
       "poster": "/assets/media/day13/primela-rose-ai-generated-girl-red-black-kunoichi-dragon-ninja-dual-katana-studio-reel.poster.jpg",
-      "title": "Kunoichi Dragon Ninja Cosplay Video [60fps] \u2014 Dual Katana Sword Action & Thigh-High Boots"
+      "title": "Kunoichi Dragon Ninja Cosplay Video [60fps] — Dual Katana Sword Action & Thigh-High Boots"
     },
     "ai-generated-girl-sakura-naruto-cosplay-sony-headphones-japanese-blue-bird-singer": {
       "surface": "video-watch",
@@ -439,7 +441,7 @@
       "surface": "web-ai",
       "mp4": null,
       "poster": null,
-      "title": "AI Girl Generator Full Body vs. Primela Rose\u2019s 90 Real-Physics 4K Lookbooks [2026 Ranked]"
+      "title": "AI Girl Generator Full Body vs. Primela Rose’s 90 Real-Physics 4K Lookbooks [2026 Ranked]"
     },
     "ai-girl-in-bikini-vs-4k-cosplay-lookbooks-2026-guide": {
       "surface": "web-ai",
@@ -487,7 +489,7 @@
       "surface": "video-watch",
       "mp4": "/assets/media/day19/primela-rose-ai-girl-singing-video-desvelado-japanese-cover-sailor-seifuku-sony-headphones.mp4",
       "poster": "/assets/media/day19/primela-rose-ai-girl-singing-video-desvelado-japanese-cover-sailor-seifuku-sony-headphones.poster.jpg",
-      "title": "Bobby Pulido \"Desvelado\" (Japanese Anime Cover) \u2014 Sailor Seifuku Studio Singing Video [HD]"
+      "title": "Bobby Pulido \"Desvelado\" (Japanese Anime Cover) — Sailor Seifuku Studio Singing Video [HD]"
     },
     "ai-girl-singing-video-kawaii-tataraka-japanese-lavender-neko-catgirl-sony-headphones": {
       "surface": "video-watch",
@@ -505,7 +507,7 @@
       "surface": "video-watch",
       "mp4": "/assets/media/day22/primela-rose-ai-girl-singing-video-taquicardia-japanese-monochrome-hoodie-sony-headphones.mp4",
       "poster": "/assets/media/day22/primela-rose-ai-girl-singing-video-taquicardia-japanese-monochrome-hoodie-sony-headphones.poster.jpg",
-      "title": "(Japanese R&B Studio Session) \u2014 Monochrome Hoodie & Sony MDR-7506 Headphones [HD] (\"Taquicardia\" 60fps 4K Video)"
+      "title": "(Japanese R&B Studio Session) — Monochrome Hoodie & Sony MDR-7506 Headphones [HD] (\"Taquicardia\" 60fps 4K Video)"
     },
     "ai-girlfriend-photos-virtual-waifu-4k-gallery": {
       "surface": "image-lookbook",
@@ -613,7 +615,7 @@
       "surface": "video-watch",
       "mp4": "/assets/media/day1/primela-rose-ai-singer-studio-vocal-performance.mp4",
       "poster": "/assets/media/day1/primela-rose-ai-singer-studio-vocal-performance.poster.jpg",
-      "title": "AI Singing Girl & Famous AI Singer [2026 Ranked #1]: Watch Primela Rose\u2019s Realistic Studio Vocal Videos"
+      "title": "AI Singing Girl & Famous AI Singer [2026 Ranked #1]: Watch Primela Rose’s Realistic Studio Vocal Videos"
     },
     "ai-singers-virtual-pop-stars-japanese-anime-music-videos": {
       "surface": "image-lookbook",
@@ -625,43 +627,43 @@
       "surface": "video-watch",
       "mp4": "/assets/media/day23/primela-rose-ai-singing-girl-ai-singer-japanese-anime-rock-magenta-twintails-heterochromia-sony-headphones.mp4",
       "poster": "/assets/media/day23/primela-rose-ai-singing-girl-ai-singer-japanese-anime-rock-magenta-twintails-heterochromia-sony-headphones.poster.jpg",
-      "title": "Japanese Anime Pop-Rock Studio Singer (\"Kiwame Na\") \u2014 Magenta Twin-Tails & Heterochromia Eyes [HD]"
+      "title": "Japanese Anime Pop-Rock Studio Singer (\"Kiwame Na\") — Magenta Twin-Tails & Heterochromia Eyes [HD]"
     },
     "ai-singing-girl-emilia-rezero-cosplay-recollect-english-anime-rock-sony-headphones": {
       "surface": "video-watch",
       "mp4": "/assets/media/day25/primela-rose-ai-singing-girl-emilia-rezero-cosplay-recollect-english-anime-rock-sony-headphones.mp4",
       "poster": "/assets/media/day25/primela-rose-ai-singing-girl-emilia-rezero-cosplay-recollect-english-anime-rock-sony-headphones.poster.jpg",
-      "title": "AI Singing Girl Emilia Cosplay (Re:Zero IRL) \u2014 \"Recollect\" English Anime Rock Studio Video & Sony Headphones [HD]"
+      "title": "AI Singing Girl Emilia Cosplay (Re:Zero IRL) — \"Recollect\" English Anime Rock Studio Video & Sony Headphones [HD]"
     },
     "ai-singing-girl-im-back-hello-kitty-sanrio-bedroom-pink-heart-mic-coquette-bow-top": {
       "surface": "video-watch",
       "mp4": "/assets/media/day28/primela-rose-ai-singing-girl-im-back-hello-kitty-sanrio-bedroom-pink-heart-mic-coquette-bow-top.mp4",
       "poster": "/assets/media/day28/primela-rose-ai-singing-girl-im-back-hello-kitty-sanrio-bedroom-pink-heart-mic-coquette-bow-top.poster.jpg",
-      "title": "AI Singing Girl \"I'm Back\" (Gamer Girl Rap-Pop Cover) \u2014 Hello Kitty Bedroom, Coquette Bow Top & Pink Heart Mic [HD]"
+      "title": "AI Singing Girl \"I'm Back\" (Gamer Girl Rap-Pop Cover) — Hello Kitty Bedroom, Coquette Bow Top & Pink Heart Mic [HD]"
     },
     "ai-singing-girl-let-the-moment-guide-yellow-smiley-top-pink-heart-clips-studio-headphones": {
       "surface": "video-watch",
       "mp4": "/assets/media/day26/primela-rose-ai-singing-girl-let-the-moment-guide-yellow-smiley-top-pink-heart-clips-studio-headphones.mp4",
       "poster": "/assets/media/day26/primela-rose-ai-singing-girl-let-the-moment-guide-yellow-smiley-top-pink-heart-clips-studio-headphones.poster.jpg",
-      "title": "AI Singing Girl \"Let The Moment Guide\" \u2014 Yellow Smiley Crop Top, Pink Heart Clips & Studio Headphones [HD]"
+      "title": "AI Singing Girl \"Let The Moment Guide\" — Yellow Smiley Crop Top, Pink Heart Clips & Studio Headphones [HD]"
     },
     "ai-singing-girl-love-keyshia-cole-cover-pompompurin-hoodie-sony-headphones": {
       "surface": "video-watch",
       "mp4": "/assets/media/day27/primela-rose-ai-singing-girl-love-keyshia-cole-cover-pompompurin-hoodie-sony-headphones.mp4",
       "poster": "/assets/media/day27/primela-rose-ai-singing-girl-love-keyshia-cole-cover-pompompurin-hoodie-sony-headphones.poster.jpg",
-      "title": "AI Singing Girl \"Love\" (Keyshia Cole R&B Cover) \u2014 Pink Hair, Pompompurin Ear Hoodie & Sony Headphones [HD]"
+      "title": "AI Singing Girl \"Love\" (Keyshia Cole R&B Cover) — Pink Hair, Pompompurin Ear Hoodie & Sony Headphones [HD]"
     },
     "ai-singing-girl-madoka-magica-magia-english-cover-soul-gem-studio-reel": {
       "surface": "video-watch",
       "mp4": "/assets/media/day29/primela-rose-ai-singing-girl-madoka-magica-magia-english-cover-soul-gem-studio-reel.mp4",
       "poster": "/assets/media/day29/primela-rose-ai-singing-girl-madoka-magica-magia-english-cover-soul-gem-studio-reel.poster.jpg",
-      "title": "AI Singing Girl \"Magia\" (Madoka Magica English Cover) \u2014 Pink Twin-Tails, Soul Gem Choker & Sony Studio Headphones [HD]"
+      "title": "AI Singing Girl \"Magia\" (Madoka Magica English Cover) — Pink Twin-Tails, Soul Gem Choker & Sony Studio Headphones [HD]"
     },
     "ai-singing-girl-whisper-japanese-dark-pop-neon-magic-circle-blonde-bow-sony-headphones": {
       "surface": "video-watch",
       "mp4": "/assets/media/day30/primela-rose-ai-singing-girl-whisper-neon-magic-circle-blonde-bow-sony-headphones-reel.mp4",
       "poster": "/assets/media/day30/primela-rose-ai-singing-girl-whisper-neon-magic-circle-blonde-bow-sony-headphones-reel.poster.jpg",
-      "title": "AI Singing Girl \"Whisper\" (Japanese Dark-Pop Session) \u2014 Neon Magic Circle, Platinum Blonde Bow & Sony Headphones [HD]"
+      "title": "AI Singing Girl \"Whisper\" (Japanese Dark-Pop Session) — Neon Magic Circle, Platinum Blonde Bow & Sony Headphones [HD]"
     },
     "aitana-lopez-vs-emily-pellegrini-vs-primela-rose-2026": {
       "surface": "web-ai",
@@ -805,13 +807,13 @@
       "surface": "web-ai",
       "mp4": null,
       "poster": null,
-      "title": "Black Spider-Girl vs. Harajuku Y2K Mirror 4K Cosplay Lookbooks [2026 Ranked]: Inside Primela Rose\u2019s #1 Google Hits"
+      "title": "Black Spider-Girl vs. Harajuku Y2K Mirror 4K Cosplay Lookbooks [2026 Ranked]: Inside Primela Rose’s #1 Google Hits"
     },
     "blonde-misa-anime-idol-ai-singer-jrock-studio-vocals": {
       "surface": "video-watch",
       "mp4": "/assets/media/day5/primela-rose-blonde-misa-bat-clip-jrock-studio-singer.mp4",
       "poster": "/assets/media/day5/primela-rose-blonde-misa-bat-clip-jrock-studio-singer.poster.jpg",
-      "title": "Misa Amane Gothic Cosplay (Death Note IRL) & Japanese J-Rock Studio Singer Video [4K] \u2014 Primela Rose"
+      "title": "Misa Amane Gothic Cosplay (Death Note IRL) & Japanese J-Rock Studio Singer Video [4K] — Primela Rose"
     },
     "bocchi-the-rock-cosplay-girl-hitori-gotoh-onii-chan-corrido-ai-waifu": {
       "surface": "video-watch",
@@ -937,13 +939,13 @@
       "surface": "video-watch",
       "mp4": "/assets/media/day4/primela-rose-gothic-silver-hair-trapped-in-my-mind-studio-singer.mp4",
       "poster": "/assets/media/day4/primela-rose-gothic-silver-hair-trapped-in-my-mind-studio-singer.poster.jpg",
-      "title": "Famous AI Girl Singer Video (\"Trapped In My Mind\") \u2014 Silver-Haired Gothic Studio Session"
+      "title": "Famous AI Girl Singer Video (\"Trapped In My Mind\") — Silver-Haired Gothic Studio Session"
     },
     "harley-quinn-split-hair-cosplay-crimson-eyes-car-pov-lookbook": {
       "surface": "video-watch",
       "mp4": "/assets/media/day6/primela-rose-crimson-eyes-closeup-car-selfie-pov-reel.mp4",
       "poster": "/assets/media/day6/primela-rose-crimson-eyes-closeup-car-selfie-pov-reel.poster.jpg",
-      "title": "Harley Quinn Cosplay IRL (Pink & Blue Split Pigtails) \u2014 4K Car Selfie & Crimson Eyes Lookbook"
+      "title": "Harley Quinn Cosplay IRL (Pink & Blue Split Pigtails) — 4K Car Selfie & Crimson Eyes Lookbook"
     },
     "hot-ai-girls-and-ai-girl-full-body-4k-photos-2026": {
       "surface": "image-lookbook",
@@ -1063,7 +1065,7 @@
       "surface": "video-watch",
       "mp4": "/assets/media/day2/primela-rose-kpop-ai-singer-bilingual-studio-vocals.mp4",
       "poster": "/assets/media/day2/primela-rose-kpop-ai-singer-bilingual-studio-vocals.poster.jpg",
-      "title": "Bilingual K-Pop AI Idol Singer (Korean & English Studio Vocals) \u2014 Watch Primela Rose [HD Video]"
+      "title": "Bilingual K-Pop AI Idol Singer (Korean & English Studio Vocals) — Watch Primela Rose [HD Video]"
     },
     "kyra-vs-thalasya-vs-primela-rose-virtual-influencers-2026": {
       "surface": "web-ai",
@@ -1177,7 +1179,7 @@
       "surface": "web-ai",
       "mp4": null,
       "poster": null,
-      "title": "10 Most Realistic AI Girls & Virtual Influencer Models [2026 Ranked] \u2014 Primela Rose vs. Aitana Lopez & Lil Miquela"
+      "title": "10 Most Realistic AI Girls & Virtual Influencer Models [2026 Ranked] — Primela Rose vs. Aitana Lopez & Lil Miquela"
     },
     "noonoouri-vs-bermuda-vs-primela-rose-virtual-models-2026": {
       "surface": "web-ai",
@@ -1189,7 +1191,7 @@
       "surface": "video-watch",
       "mp4": "/assets/media/day5/primela-rose-pastel-pink-hair-harajuku-tiedye-denim-mirror-reel.mp4",
       "poster": "/assets/media/day5/primela-rose-pastel-pink-hair-harajuku-tiedye-denim-mirror-reel.poster.jpg",
-      "title": "Pics Full Body & Harajuku Y2K Lookbook [4K Video + Photos] \u2014 Primela Rose"
+      "title": "Pics Full Body & Harajuku Y2K Lookbook [4K Video + Photos] — Primela Rose"
     },
     "pink-corset-virtual-idol-cobalt-stage-concert-closeup-guide": {
       "surface": "image-lookbook",
@@ -1207,7 +1209,7 @@
       "surface": "video-watch",
       "mp4": "/assets/media/day7/primela-rose-pink-floral-lace-dream-pop-studio-singer.mp4",
       "poster": "/assets/media/day7/primela-rose-pink-floral-lace-dream-pop-studio-singer.poster.jpg",
-      "title": "Dream-Pop Female Vocalist (\"Tell Me Why\") \u2014 Pink Floral Lace Studio Recording Session [HD Video]"
+      "title": "Dream-Pop Female Vocalist (\"Tell Me Why\") — Pink Floral Lace Studio Recording Session [HD Video]"
     },
     "pink-sakura-qipao-and-douyin-manhua-lashes-braces-4k-2026": {
       "surface": "image-lookbook",
@@ -1225,7 +1227,7 @@
       "surface": "web-ai",
       "mp4": null,
       "poster": null,
-      "title": "K-Pop Idol Dance Cover in Purple Neon Studio \u2014 Coquette Bow Tube Top & Pink Pleated Skirt [HD]"
+      "title": "K-Pop Idol Dance Cover in Purple Neon Studio — Coquette Bow Tube Top & Pink Pleated Skirt [HD]"
     },
     "real-vs-ai-girl-photos-how-to-spot-realistic-ai-generated-girls": {
       "surface": "news-discover",
@@ -1771,7 +1773,7 @@
       "surface": "image-lookbook",
       "mp4": null,
       "poster": null,
-      "title": "InfiniteTalk & WanVideoWrapper ComfyUI 544\u00d7960 Audio-Scale Lip-Sync Guide [2026 Tutorial]"
+      "title": "InfiniteTalk & WanVideoWrapper ComfyUI 544×960 Audio-Scale Lip-Sync Guide [2026 Tutorial]"
     },
     "tiktok-ai-girl-video-new-zombie-ai-music-video-game-809630": {
       "surface": "image-lookbook",
@@ -1994,6 +1996,42 @@
       "mp4": "/assets/media/day34/primela-rose-zombie-alt-rock-ai-singer-vocal-cover-studio-reel.mp4",
       "poster": "/assets/media/day34/primela-rose-zombie-alt-rock-ai-singer-vocal-cover-studio-reel.poster.jpg",
       "title": "Alt-Rock & Dark Pop AI Singer Studio Session [2026] (\"Zombie\" 60fps 4K Video)"
+    },
+    "kling-vs-wan-vs-grok-ai-video-models-2026": {
+      "surface": "web-ai",
+      "mp4": null,
+      "poster": null,
+      "title": "Kling vs. Wan 2.2 vs. Grok AI Video Models [December 2026 Realism & 60fps Test]"
+    },
+    "fanvue-ai-creator-subscription-cost-worth-it-december-2026": {
+      "surface": "web-ai",
+      "mp4": null,
+      "poster": null,
+      "title": "Fanvue AI Creator Subscription Cost [December 2026]: $9.99 All-Inclusive vs. PPV DM Locks"
+    },
+    "douyin-asian-girl-braces-full-body-4k-lookbook-107": {
+      "surface": "image-lookbook",
+      "mp4": null,
+      "poster": null,
+      "title": "Douyin Asian Girl with Metallic Braces & Manhua Lashes — Full-Body 4K Lookbook #107"
+    },
+    "grok-15-second-ai-girl-60fps-motion-watch-page-154": {
+      "surface": "video-watch",
+      "mp4": "/assets/media/day52/primela-rose-grok-15-second-ai-girl-60fps-motion-watch-page-154-reel.mp4",
+      "poster": "/assets/media/day52/primela-rose-grok-15-second-ai-girl-60fps-motion-watch-page-154-reel.poster.jpg",
+      "title": "\"Check Out My New Suit!\" — 15-Second Grok AI Girl Interactive Pose & Voice Reel (#154)"
+    },
+    "east-asian-douyin-abg-60fps-reel-watch-page-155": {
+      "surface": "video-watch",
+      "mp4": "/assets/media/day52/primela-rose-east-asian-douyin-abg-60fps-reel-watch-page-155-reel.mp4",
+      "poster": "/assets/media/day52/primela-rose-east-asian-douyin-abg-60fps-reel-watch-page-155-reel.poster.jpg",
+      "title": "Japanese, Korean & Chinese Douyin ABG Aesthetic — 60fps Vertical Motion Watch Page (#155)"
+    },
+    "december-2026-virtual-influencer-fanvue-ai-creator-trends-news": {
+      "surface": "news-discover",
+      "mp4": null,
+      "poster": null,
+      "title": "December 2026 Report: Why Multi-Platform AI Creators Are Winning Google Discover, Pinterest & Fanvue"
     }
   }
 }

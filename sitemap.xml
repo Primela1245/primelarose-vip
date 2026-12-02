@@ -4,13 +4,13 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://primelarose.com/</loc>
-    <lastmod>2026-12-01T15:34:51-08:00</lastmod>
+    <lastmod>2026-12-02T09:30:00-08:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://primelarose.com/blog/</loc>
-    <lastmod>2026-12-01T15:34:51-08:00</lastmod>
+    <lastmod>2026-12-02T09:30:00-08:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -6439,5 +6439,77 @@
       <video:publication_date>2026-11-17T08:00:00-08:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
+  </url>
+  <url>
+    <loc>https://primelarose.com/blog/kling-vs-wan-vs-grok-ai-video-models-2026/</loc>
+    <lastmod>2026-12-02T09:30:00-08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://primelarose.com/assets/media/lookbook/kling-vs-wan-vs-grok-ai-video-models-2026-4k.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://primelarose.com/blog/fanvue-ai-creator-subscription-cost-worth-it-december-2026/</loc>
+    <lastmod>2026-12-02T09:30:00-08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://primelarose.com/assets/media/lookbook/fanvue-ai-creator-subscription-cost-worth-it-december-2026-4k.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://primelarose.com/blog/douyin-asian-girl-braces-full-body-4k-lookbook-107/</loc>
+    <lastmod>2026-12-02T09:30:00-08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://primelarose.com/assets/media/lookbook/douyin-asian-girl-braces-full-body-4k-lookbook-107-4k.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://primelarose.com/blog/grok-15-second-ai-girl-60fps-motion-watch-page-154/</loc>
+    <lastmod>2026-12-02T09:30:00-08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://primelarose.com/assets/media/day52/primela-rose-grok-15-second-ai-girl-60fps-motion-watch-page-154-reel.poster.jpg</image:loc>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://primelarose.com/assets/media/day52/primela-rose-grok-15-second-ai-girl-60fps-motion-watch-page-154-reel.poster.jpg</video:thumbnail_loc>
+      <video:title>"Check Out My New Suit!" — 15-Second Grok AI Girl Interactive Pose &amp; Voice Reel (#154)</video:title>
+      <video:description>Watch #1 realistic AI model Primela Rose (@primelarose) in her 15-second native-voice Grok AI girl suit showcase &amp; interactive pose reel (#154) with exact Whisper transcript.</video:description>
+      <video:content_loc>https://primelarose.com/assets/media/day52/primela-rose-grok-15-second-ai-girl-60fps-motion-watch-page-154-reel.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-12-02T09:30:00-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://primelarose.com/blog/east-asian-douyin-abg-60fps-reel-watch-page-155/</loc>
+    <lastmod>2026-12-02T09:30:00-08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://primelarose.com/assets/media/day52/primela-rose-east-asian-douyin-abg-60fps-reel-watch-page-155-reel.poster.jpg</image:loc>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://primelarose.com/assets/media/day52/primela-rose-east-asian-douyin-abg-60fps-reel-watch-page-155-reel.poster.jpg</video:thumbnail_loc>
+      <video:title>Japanese, Korean &amp; Chinese Douyin ABG Aesthetic — 60fps Vertical Motion Watch Page (#155)</video:title>
+      <video:description>Stream Primela Rose's (@primelarose) 60fps East Asian Japanese, Korean Ulzzang, and Chinese Douyin ABG aesthetic vertical motion reel (#155) on our dedicated Google Video Watch Page.</video:description>
+      <video:content_loc>https://primelarose.com/assets/media/day52/primela-rose-east-asian-douyin-abg-60fps-reel-watch-page-155-reel.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-02T09:30:00-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://primelarose.com/blog/december-2026-virtual-influencer-fanvue-ai-creator-trends-news/</loc>
+    <lastmod>2026-12-02T09:30:00-08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://primelarose.com/assets/media/discover/december-2026-virtual-influencer-fanvue-ai-creator-trends-news-discover-16x9.jpg</image:loc>
+    </image:image>
   </url>
 </urlset>
