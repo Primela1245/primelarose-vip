@@ -1,9 +1,9 @@
 {
   "counts": {
-    "web-ai": 65,
-    "image-lookbook": 129,
-    "video-watch": 117,
-    "news-discover": 7
+    "web-ai": 67,
+    "image-lookbook": 130,
+    "video-watch": 119,
+    "news-discover": 8
   },
   "mp4_to_watch_slug": {
     "/assets/media/day28/primela-rose-ai-singing-girl-im-back-hello-kitty-sanrio-bedroom-pink-heart-mic-coquette-bow-top.mp4": "ai-singing-girl-im-back-hello-kitty-sanrio-bedroom-pink-heart-mic-coquette-bow-top",
@@ -122,7 +122,9 @@
     "/assets/media/day37/primela-rose-best-douyin-ai-girls-chinese-qipao-4k-2026-reel.mp4": "tiktok-ai-girl-video-douyin-qipao-manhua-lashes-braces-611998",
     "/assets/media/day9/primela-rose-abg-ai-generated-girl-motion-reel-2.mp4": "tiktok-ai-girl-video-viral-primelarose-tiktok-motion-reel-abg-458270",
     "/assets/media/day52/primela-rose-grok-15-second-ai-girl-60fps-motion-watch-page-154-reel.mp4": "grok-15-second-ai-girl-60fps-motion-watch-page-154",
-    "/assets/media/day52/primela-rose-east-asian-douyin-abg-60fps-reel-watch-page-155-reel.mp4": "east-asian-douyin-abg-60fps-reel-watch-page-155"
+    "/assets/media/day52/primela-rose-east-asian-douyin-abg-60fps-reel-watch-page-155-reel.mp4": "east-asian-douyin-abg-60fps-reel-watch-page-155",
+    "/assets/media/day53/primela-rose-ai-girlfriend-mall-shopping-vlog-pov-watch-page-156-reel.mp4": "ai-girlfriend-mall-shopping-vlog-pov-watch-page-156",
+    "/assets/media/day53/primela-rose-realistic-asian-ai-girl-1080p-motion-watch-page-157-reel.mp4": "realistic-asian-ai-girl-1080p-motion-watch-page-157"
   },
   "pages": {
     "100-full-body-4k-lookbook-girls-milestone-2026": {
@@ -2032,6 +2034,42 @@
       "mp4": null,
       "poster": null,
       "title": "December 2026 Report: Why Multi-Platform AI Creators Are Winning Google Discover, Pinterest & Fanvue"
+    },
+    "ai-model-woman-rankings-2026-primela-rose-vs-aitana-lopez-imma": {
+      "surface": "web-ai",
+      "mp4": null,
+      "poster": null,
+      "title": "Most Realistic AI Model Woman [December 2026 Ranked]: Primela Rose vs. Aitana Lopez, Emily Pellegrini & Imma"
+    },
+    "ai-model-girl-full-body-realism-guide-fanvue-2026": {
+      "surface": "web-ai",
+      "mp4": null,
+      "poster": null,
+      "title": "AI Model Girl Full Body [December 2026 Guide]: How to Verify Real 4K Proportions Before Subscribing on Fanvue"
+    },
+    "asian-ai-model-woman-full-body-4k-lookbook-109": {
+      "surface": "image-lookbook",
+      "mp4": null,
+      "poster": null,
+      "title": "Asian AI Model Woman with Douyin Lashes & Braces — Uncropped Full-Body 4K Lookbook #109"
+    },
+    "ai-girlfriend-mall-shopping-vlog-pov-watch-page-156": {
+      "surface": "video-watch",
+      "mp4": "/assets/media/day53/primela-rose-ai-girlfriend-mall-shopping-vlog-pov-watch-page-156-reel.mp4",
+      "poster": "/assets/media/day53/primela-rose-ai-girlfriend-mall-shopping-vlog-pov-watch-page-156-reel.poster.jpg",
+      "title": "\"Heading to the Mall to Find Something Cute!\" — AI Girlfriend Voice POV Vlog (#156)"
+    },
+    "realistic-asian-ai-girl-1080p-motion-watch-page-157": {
+      "surface": "video-watch",
+      "mp4": "/assets/media/day53/primela-rose-realistic-asian-ai-girl-1080p-motion-watch-page-157-reel.mp4",
+      "poster": "/assets/media/day53/primela-rose-realistic-asian-ai-girl-1080p-motion-watch-page-157-reel.poster.jpg",
+      "title": "Realistic Asian AI Girl Full-HD 1080p Vertical Motion & Douyin Aesthetic Watch Page (#157)"
+    },
+    "google-images-ai-model-search-boom-december-2026-report": {
+      "surface": "news-discover",
+      "mp4": null,
+      "poster": null,
+      "title": "December 2026 Search Report: Why Pure 4K Lookbooks & Video Watch Pages Are Ranking #1 on Google Images"
     }
   }
 }
