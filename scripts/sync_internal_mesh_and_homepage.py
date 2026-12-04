@@ -217,6 +217,18 @@ def main():
     <!-- END_INTERNAL_CROSS_LINK_MESH -->"""
 
         ptxt = post["path"].read_text(encoding="utf-8")
+        # NEVER inject 8-Guide blog cross-link mesh into Pure Video Watch Pages (Google Watch-Page rule!)
+        if 'data-page-type="video-watch"' in ptxt[:400]:
+            cleaned = re.sub(
+                r"\s*<!-- START_INTERNAL_CROSS_LINK_MESH -->[\s\S]*?<!-- END_INTERNAL_CROSS_LINK_MESH -->",
+                "",
+                ptxt,
+                count=1,
+            )
+            if cleaned != ptxt:
+                post["path"].write_text(cleaned, encoding="utf-8")
+                updated_count += 1
+            continue
         if "<!-- START_INTERNAL_CROSS_LINK_MESH -->" in ptxt:
             new_ptxt = re.sub(
                 r"<!-- START_INTERNAL_CROSS_LINK_MESH -->[\s\S]*?<!-- END_INTERNAL_CROSS_LINK_MESH -->",

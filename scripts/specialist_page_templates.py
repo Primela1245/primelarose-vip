@@ -300,8 +300,9 @@ def render_image_lookbook_page(slug: str, title: str, h1: str, desc: str, keywor
 
 def render_video_watch_page(slug: str, title: str, h1: str, desc: str, keywords: str, badge: str,
                             pub_iso: str, pub_human: str, video_abs: str, poster_abs: str,
-                            duration_sec: int, transcript_or_notes: str, lookbook_link: str) -> str:
-    """Surface 4: Pure YouTube-Style Google Video Watch Page (VideoObject ONLY — NO embedUrl, NO competing 4K photo above fold!)."""
+                            duration_sec: int, transcript_or_notes: str, lookbook_link: str,
+                            vid_w: int = 1080, vid_h: int = 1920) -> str:
+    """Surface 4: Pure YouTube-Style Google Video Watch Page (Video player FIRST at top of <main>, <180 words, 0 <article>, 0 competing photos, VideoObject ONLY — NO embedUrl!)."""
     url = f"{SITE}/blog/{slug}/"
     ld = [
         {
@@ -314,8 +315,8 @@ def render_video_watch_page(slug: str, title: str, h1: str, desc: str, keywords:
             "thumbnailUrl": [poster_abs],
             "uploadDate": pub_iso,
             "duration": f"PT{max(1, int(duration_sec))}S",
-            "width": 1080,
-            "height": 1920,
+            "width": int(vid_w),
+            "height": int(vid_h),
             "isFamilyFriendly": True,
             "contentUrl": video_abs,
             "encodingFormat": "video/mp4",
@@ -328,49 +329,66 @@ def render_video_watch_page(slug: str, title: str, h1: str, desc: str, keywords:
             "@type": "BreadcrumbList",
             "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "Primela Rose", "item": f"{SITE}/"},
-                {"@type": "ListItem", "position": 2, "name": "60fps Video Watch Pages", "item": f"{SITE}/blog/"},
+                {"@type": "ListItem", "position": 2, "name": "60fps Video Watch Pages", "item": f"{SITE}/blog/?surface=video-watch"},
                 {"@type": "ListItem", "position": 3, "name": h1, "item": url},
             ],
         },
     ]
     extra_meta = (
         f'  <meta property="og:video" content="{video_abs}">\n'
+        f'  <meta property="og:video:secure_url" content="{video_abs}">\n'
         f'  <meta property="og:video:type" content="video/mp4">\n'
-        f'  <meta property="og:video:width" content="1080">\n'
-        f'  <meta property="og:video:height" content="1920">\n'
+        f'  <meta property="og:video:width" content="{int(vid_w)}">\n'
+        f'  <meta property="og:video:height" content="{int(vid_h)}">\n'
     )
-    return _head_shell(title, desc, keywords, slug, "video.other", poster_abs, 1080, 1920, "video-watch", ld, extra_meta) + f"""
-  <main class="max-w-3xl mx-auto px-4 py-6">
-    <div class="mb-3 flex flex-wrap items-center gap-2 text-xs font-bold uppercase tracking-wider text-rose-400">
-      <a href="/blog/" class="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-gray-300">← All Videos</a>
-      <span class="px-3 py-1 rounded-full bg-rose-500/15 border border-rose-500/30">{html_mod.escape(badge)}</span>
-      <time datetime="{pub_iso[:10]}" class="text-gray-400">{html_mod.escape(pub_human)}</time>
-    </div>
-    <h1 class="text-xl sm:text-3xl font-display font-extrabold text-white leading-tight mb-5">{html_mod.escape(h1)}</h1>
-
-    <!-- PURE YOUTUBE-STYLE VIDEO WATCH THEATER (75%+ ABOVE-THE-FOLD VIEWPORT DOMINANCE) -->
-    <section class="glass-card rounded-3xl overflow-hidden border-2 border-rose-500/50 max-w-[520px] mx-auto shadow-2xl" id="watch-video">
-      <div class="px-4 py-2.5 bg-dark-900 border-b border-white/10 flex items-center justify-between text-xs font-bold text-white">
-        <span class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-rose-500"></span> ▶ OFFICIAL 60FPS VIDEO WATCH PAGE</span>
-        <span class="text-rose-300">@primelarose</span>
-      </div>
-      <div class="relative w-full aspect-[9/16] bg-dark-950">
-        <video id="watch-native-video" controls playsinline webkit-playsinline preload="metadata" width="1080" height="1920" src="{video_abs}" poster="{poster_abs}" title="{html_mod.escape(h1)}" class="w-full h-full object-cover block">
+    return _head_shell(title, desc, keywords, slug, "video.other", poster_abs, int(vid_w), int(vid_h), "video-watch", ld, extra_meta) + f"""
+  <main class="max-w-5xl mx-auto px-3 sm:px-6 pt-4 pb-12">
+    <!-- PURE YOUTUBE-STYLE DARK THEATER VIDEO STAGE (FIRST ABOVE-THE-FOLD ELEMENT — 75%+ VIEWPORT DOMINANCE) -->
+    <section id="watch-video" class="w-full rounded-2xl sm:rounded-3xl overflow-hidden bg-black border border-white/15 shadow-2xl">
+      <div class="w-full bg-black flex items-center justify-center" style="min-height:min(74vh,720px);">
+        <video
+          id="watch-native-video"
+          controls
+          playsinline
+          webkit-playsinline
+          preload="metadata"
+          width="{int(vid_w)}"
+          height="{int(vid_h)}"
+          src="{video_abs}"
+          poster="{poster_abs}"
+          title="{html_mod.escape(h1)}"
+          aria-label="{html_mod.escape(h1)}"
+          class="block mx-auto bg-black"
+          style="max-height:74vh;height:min(74vh,720px);width:auto;max-width:100%;object-fit:contain;">
           <source src="{video_abs}" type="video/mp4">
         </video>
       </div>
     </section>
 
-    {_fanvue_bar()}
-
-    <section class="glass-card rounded-3xl p-6 mt-6">
-      <h2 class="text-lg font-display font-bold text-white mb-2">Video Notes &amp; Transcript</h2>
-      <p class="text-sm text-gray-300 leading-relaxed">{transcript_or_notes}</p>
-      <div class="mt-4 pt-4 border-t border-white/10 flex flex-wrap gap-3 text-xs font-bold">
-        <a href="{lookbook_link}" class="text-emerald-400 hover:underline">📸 View Matching 4K Lookbook Page →</a>
-        <a href="https://fanvue.com/primelarose" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">🔓 Full Extended VIP Videos ($9.99/Mo) →</a>
+    <div class="mt-4 space-y-4">
+      <div class="flex flex-wrap items-center gap-2 text-xs font-bold uppercase tracking-wider text-rose-400">
+        <span class="px-2.5 py-1 rounded-full bg-rose-500/15 border border-rose-500/30">{html_mod.escape(badge)}</span>
+        <time datetime="{pub_iso[:10]}" class="text-gray-400">{html_mod.escape(pub_human)}</time>
+        <span class="text-gray-500">•</span>
+        <span class="text-gray-400">{max(1, int(duration_sec))}s HD Video</span>
       </div>
-    </section>
+      <h1 class="text-xl sm:text-3xl font-display font-extrabold text-white leading-tight">{html_mod.escape(h1)}</h1>
+
+      <div class="glass-card rounded-2xl p-4 sm:p-5 text-sm text-gray-300 leading-relaxed">
+        <p>{transcript_or_notes}</p>
+      </div>
+
+      <div data-fanvue-cta="watch-bar" class="p-4 rounded-2xl bg-gradient-to-r from-rose-600/20 via-pink-600/15 to-purple-600/20 border border-rose-500/40 flex flex-col sm:flex-row items-center justify-between gap-3">
+        <p class="text-xs sm:text-sm font-display font-bold text-white">🔓 Watch Extended Uncut HD Videos &amp; 100+ 4K Sets ($9.99/Mo Flat — Zero PPV Locks)</p>
+        <a href="https://fanvue.com/primelarose" target="_blank" rel="noopener noreferrer" class="px-5 py-2 rounded-full bg-rose-600 hover:bg-rose-500 text-white text-xs font-extrabold whitespace-nowrap shadow-lg">Unlock VIP Vault →</a>
+      </div>
+
+      <nav class="pt-2 flex flex-wrap items-center gap-3 text-xs font-bold">
+        <a href="/blog/?surface=video-watch" class="px-3.5 py-2 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 text-gray-200">← All 60fps Videos</a>
+        <a href="{lookbook_link}" class="px-3.5 py-2 rounded-full bg-white/5 hover:bg-emerald-500/20 border border-white/10 text-emerald-300">📸 4K Lookbook Archive →</a>
+        <a href="/about/" class="px-3.5 py-2 rounded-full bg-white/5 hover:bg-rose-500/20 border border-white/10 text-rose-300">✨ Official Bio &amp; Music →</a>
+      </nav>
+    </div>
   </main>
 """ + _footer()
 
