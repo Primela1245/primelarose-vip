@@ -29,10 +29,12 @@ CORE_PILLARS = [
 
 
 def extract_post_meta(post_file: Path) -> dict | None:
-    txt = post_file.read_text(encoding="utf-8")
-    if 'noindex' in txt[:2500].lower():
-        return None
     slug = post_file.parent.name
+    if slug.startswith("tiktok-"):
+        return None
+    txt = post_file.read_text(encoding="utf-8")
+    if 'noindex' in txt[:8000].lower():
+        return None
     url = f"/blog/{slug}/"
 
     m_title = re.search(r"<title>([^<]+)</title>", txt, re.I)
@@ -100,8 +102,8 @@ def main():
             </div>
           </a>
           <div class="px-5 pb-4 pt-2 border-t border-white/10 flex items-center justify-between text-xs font-bold">
-            <a href="{p['url']}" class="text-rose-400 hover:text-rose-300 transition">📖 Read Full 2026 Guide →</a>
-            <a href="https://fanvue.com/primelarose" target="_blank" rel="noopener noreferrer" class="text-gray-300 hover:text-white transition">🔓 VIP Vault ↗</a>
+            <a href="{p['url']}" class="text-rose-400 hover:text-rose-300 transition">📖 Read Full Guide →</a>
+            <span class="text-gray-500 text-[11px]">2026 Archive</span>
           </div>
         </article>""")
 

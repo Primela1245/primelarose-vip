@@ -126,8 +126,9 @@ def _fanvue_bar() -> str:
 
 
 def _footer() -> str:
-    return """  <footer class="max-w-5xl mx-auto px-4 mt-16 pt-8 border-t border-white/10 text-center text-xs text-gray-500">
-    © 2026 Primela Rose (<a href="/" class="text-rose-400 hover:underline">primelarose.com</a>) • <a href="https://fanvue.com/primelarose" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">Fanvue VIP Vault</a> • <a href="/blog/" class="text-gray-400 hover:underline">Blog Directory</a>
+    return """  <footer class="max-w-5xl mx-auto px-4 mt-16 pt-8 border-t border-white/10 text-center text-xs text-gray-500 space-y-2">
+    <p>© 2026 Primela Rose (<a href="/" class="text-rose-400 hover:underline">primelarose.com</a>) • <a href="/about/" class="text-gray-400 hover:underline">About</a> • <a href="/blog/" class="text-gray-400 hover:underline">Archive</a> • <a href="/privacy/" class="text-gray-400 hover:underline">Privacy &amp; AI Disclosure</a></p>
+    <p class="text-[11px] text-gray-500">Primela Rose is an original virtual artist &amp; AI-assisted fashion/music creative project.</p>
   </footer>
 </body>
 </html>"""
@@ -198,7 +199,7 @@ def render_web_ai_page(slug: str, title: str, h1: str, desc: str, keywords: str,
     <h1 class="text-2xl sm:text-4xl font-display font-extrabold text-white leading-tight mb-6">{html_mod.escape(h1)}</h1>
 
     <blockquote class="glass-card rounded-3xl p-6 border-l-4 border-rose-500 mb-6 text-sm sm:text-base text-gray-200 leading-relaxed">
-      <div class="text-xs font-extrabold uppercase tracking-wider text-rose-400 mb-2">⚡ Direct 2026 Answer (Web &amp; AI Summary)</div>
+      <div class="text-xs font-extrabold uppercase tracking-wider text-rose-400 mb-2">✨ Quick Summary</div>
       {html_mod.escape(direct_answer)}
     </blockquote>
 
