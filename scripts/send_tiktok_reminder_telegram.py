@@ -27,6 +27,11 @@ MASTER_REMINDER_HTML = """🌸 <b>PRIMELA ROSE (@primelarose) — TIKTOK 14-DAY 
 • Keep shoulders/collarbone covered on TikTok (button-up shirt, oversized hoodie, sweater, gaming jersey + braces/glasses).
 • Drop your 6s Grok clip in chat before uploading so we stretch it to <b>0:08s</b> with smooth handheld gimbal sway &amp; strip 100% of the AI metadata (<code>-map_metadata -1</code>).
 
+🔥 <b>HUMAN WARM-UP &amp; "15 BEFORE / 15 AFTER" ANTI-ZERO-VIEW ROUTINE:</b>
+• <b>Dec 10–13 (4-Day Re-Warmup, ZERO Posting):</b> Watch &amp; search ONLY your niche (<code>#abg</code>, <code>#douyin</code>, <code>#cosplay</code>, <code>#braces</code>, <code>#animeirl</code>) 20–30 min/day on your normal US IP (no VPN switches!) + save winning hooks to your Idea List.
+• <b>Readiness Gate (Dec 13):</b> Check <i>Settings → Account status</i> &amp; confirm 90%+ of your FYP is your exact niche before posting.
+• <b>Every Post on Dec 14+:</b> Scroll niche FYP <b>10–15 min BEFORE posting</b> → post 1 clean clip (<code>Life → Cool 25–35%</code>, <code>AI-generated content ON</code>, 5 hashtags, zero <code>.com</code> links) → scroll niche FYP <b>10–15 min AFTER posting</b> (never close app cold!).
+
 🔥 <b>YOUR 8 VIRAL COPY-PASTE TIKTOK CAPTIONS &amp; HASHTAGS (TAP TO COPY ON DEC 14+):</b>
 
 1️⃣ <b>The Braces Question Hook:</b>
@@ -99,12 +104,19 @@ if __name__ == "__main__":
         send_telegram_message(MASTER_REMINDER_HTML)
     elif mode == "daily_check":
         # Only send on milestone reminder days so there is zero daily spam:
-        # 7 days left (Dec 7), 3 days left (Dec 11), 1 day left (Dec 13), and GO-LIVE DAY (Dec 14)
-        if days_left in (7, 3, 1, 0):
+        # 7d left (Dec 7), 4d left (Dec 10 = START 4-Day Re-Warmup!), 3d left (Dec 11 = Day 2 Search Niche),
+        # 1d left (Dec 13 = FYP Readiness Gate Check), and GO-LIVE DAY (Dec 14 = 15-Before / Post / 15-After!)
+        if days_left in (7, 4, 3, 1, 0):
             if days_left == 0:
-                header = "🟢🎉 <b>TODAY IS DECEMBER 14, 2026 — YOUR 14-DAY TIKTOK COOLDOWN IS OFFICIALLY OVER!</b> 🎉🟢\n\nYou are cleared to post 1 Grok video today on <b>@primelarose</b>!\n\n"
+                header = "🟢🎉 <b>TODAY IS DECEMBER 14, 2026 — COOLDOWN OVER! RUN THE 15-BEFORE / POST / 15-AFTER ROUTINE!</b> 🎉🟢\n\nScroll your niche FYP 10–15 min FIRST, post 1 clean Grok clip on <b>@primelarose</b>, then scroll 10–15 min AFTER!\n\n"
+            elif days_left == 4:
+                header = "🔥 <b>DEC 10 — START YOUR 4-DAY TIKTOK NICHE RE-WARMUP (4 DAYS UNTIL DEC 14)!</b> 🔥\n\n<b>Warmup Day 1:</b> Watch niche videos (#abg, #douyin, #cosplay, #braces) for 20–30 min naturally. ZERO posting &amp; no profile edits today!\n\n"
+            elif days_left == 3:
+                header = "🔥 <b>DEC 11 — TIKTOK WARMUP DAY 2 (3 DAYS UNTIL DEC 14)!</b> 🔥\n\n<b>Warmup Day 2:</b> Search exact niche keywords (douyin makeup, asian cosplay, braces girl) and watch ONLY niche videos for 20–30 min to lock your FYP!\n\n"
+            elif days_left == 1:
+                header = "⏳ <b>DEC 13 — FINAL WARMUP CHECK (1 DAY UNTIL DEC 14 GO-LIVE)!</b> ⏳\n\nCheck <i>Settings → Account status</i> &amp; verify 90%+ of your FYP is your exact niche (and save winning hooks to your Idea List)!\n\n"
             else:
-                header = f"⏳ <b>TIKTOK COOLDOWN COUNTDOWN: {days_left} DAY(S) LEFT UNTIL DEC 14, 2026</b> ⏳\n\n"
+                header = f"⏳ <b>TIKTOK COOLDOWN COUNTDOWN: {days_left} DAYS LEFT UNTIL DEC 14, 2026</b> ⏳\n\n"
             send_telegram_message(header + MASTER_REMINDER_HTML)
         else:
-            print(f"Today is {today} ({days_left} days until {SAFE_POST_DATE}). No scheduled alert today (alerts fire at 7d, 3d, 1d, and 0d).")
+            print(f"Today is {today} ({days_left} days until {SAFE_POST_DATE}). No scheduled alert today (alerts fire at 7d, 4d, 3d, 1d, and 0d).")
