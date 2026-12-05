@@ -4,13 +4,13 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://primelarose.com/</loc>
-    <lastmod>2026-12-03T11:40:00-08:00</lastmod>
+    <lastmod>2026-12-05T13:30:00-08:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://primelarose.com/blog/</loc>
-    <lastmod>2026-12-03T11:40:00-08:00</lastmod>
+    <lastmod>2026-12-05T13:30:00-08:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -4747,5 +4747,32 @@
     <lastmod>2026-12-04T10:30:00-08:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://primelarose.com/blog/best-ai-girl-singers-virtual-pop-stars-2026-ranked/</loc>
+    <lastmod>2026-12-05T13:30:00-08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://primelarose.com/assets/media/lookbook/best-ai-girl-singers-virtual-pop-stars-2026-ranked-4k.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://primelarose.com/blog/primela-rose-excited-studio-vlog-voice-pov-watch-page-158/</loc>
+    <lastmod>2026-12-05T13:30:00-08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://primelarose.com/assets/media/day54/primela-rose-primela-rose-excited-studio-vlog-voice-pov-watch-page-158-reel.poster.jpg</image:loc>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://primelarose.com/assets/media/day54/primela-rose-primela-rose-excited-studio-vlog-voice-pov-watch-page-158-reel.poster.jpg</video:thumbnail_loc>
+      <video:title>"I Have So Much to Share With You!" — Primela Rose Interactive Voice POV (#158)</video:title>
+      <video:description>Watch virtual pop star Primela Rose (@primelarose) in her 10-second spoken English studio update POV (#158) with exact Whisper transcript and 544×960 production notes.</video:description>
+      <video:content_loc>https://primelarose.com/assets/media/day54/primela-rose-primela-rose-excited-studio-vlog-voice-pov-watch-page-158-reel.mp4</video:content_loc>
+      <video:duration>10</video:duration>
+      <video:publication_date>2026-12-05T13:30:00-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
   </url>
 </urlset>

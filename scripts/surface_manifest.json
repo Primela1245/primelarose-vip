@@ -1,8 +1,8 @@
 {
   "counts": {
-    "web-ai": 67,
+    "web-ai": 68,
     "image-lookbook": 51,
-    "video-watch": 96,
+    "video-watch": 97,
     "news-discover": 8
   },
   "mp4_to_watch_slug": {
@@ -101,7 +101,8 @@
     "/assets/media/day52/primela-rose-grok-15-second-ai-girl-60fps-motion-watch-page-154-reel.mp4": "grok-15-second-ai-girl-60fps-motion-watch-page-154",
     "/assets/media/day52/primela-rose-east-asian-douyin-abg-60fps-reel-watch-page-155-reel.mp4": "east-asian-douyin-abg-60fps-reel-watch-page-155",
     "/assets/media/day53/primela-rose-ai-girlfriend-mall-shopping-vlog-pov-watch-page-156-reel.mp4": "ai-girlfriend-mall-shopping-vlog-pov-watch-page-156",
-    "/assets/media/day53/primela-rose-realistic-asian-ai-girl-1080p-motion-watch-page-157-reel.mp4": "realistic-asian-ai-girl-1080p-motion-watch-page-157"
+    "/assets/media/day53/primela-rose-realistic-asian-ai-girl-1080p-motion-watch-page-157-reel.mp4": "realistic-asian-ai-girl-1080p-motion-watch-page-157",
+    "/assets/media/day54/primela-rose-primela-rose-excited-studio-vlog-voice-pov-watch-page-158-reel.mp4": "primela-rose-excited-studio-vlog-voice-pov-watch-page-158"
   },
   "pages": {
     "100-full-body-4k-lookbook-girls-milestone-2026": {
@@ -1435,6 +1436,18 @@
       "mp4": null,
       "poster": null,
       "title": "December 2026 Search Report: Why Pure 4K Lookbooks & Video Watch Pages Are Ranking #1 on Google Images"
+    },
+    "best-ai-girl-singers-virtual-pop-stars-2026-ranked": {
+      "surface": "web-ai",
+      "mp4": null,
+      "poster": null,
+      "title": "Best AI Girl Singers & Virtual Pop Stars (December 2026): Primela Rose vs. Hatsune Miku, IngaRose & Xania Monet"
+    },
+    "primela-rose-excited-studio-vlog-voice-pov-watch-page-158": {
+      "surface": "video-watch",
+      "mp4": "/assets/media/day54/primela-rose-primela-rose-excited-studio-vlog-voice-pov-watch-page-158-reel.mp4",
+      "poster": "/assets/media/day54/primela-rose-primela-rose-excited-studio-vlog-voice-pov-watch-page-158-reel.poster.jpg",
+      "title": "\"I Have So Much to Share With You!\" — Primela Rose Interactive Voice POV (#158)"
     }
   }
 }
