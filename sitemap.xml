@@ -4,13 +4,13 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://primelarose.com/</loc>
-    <lastmod>2026-12-05T13:30:00-08:00</lastmod>
+    <lastmod>2026-12-06T17:15:00-08:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://primelarose.com/blog/</loc>
-    <lastmod>2026-12-05T13:30:00-08:00</lastmod>
+    <lastmod>2026-12-06T17:15:00-08:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -4772,6 +4772,33 @@
       <video:content_loc>https://primelarose.com/assets/media/day54/primela-rose-primela-rose-excited-studio-vlog-voice-pov-watch-page-158-reel.mp4</video:content_loc>
       <video:duration>10</video:duration>
       <video:publication_date>2026-12-05T13:30:00-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://primelarose.com/blog/how-ai-singers-and-virtual-pop-stars-are-made-2026-guide/</loc>
+    <lastmod>2026-12-06T17:15:00-08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://primelarose.com/assets/media/lookbook/how-ai-singers-and-virtual-pop-stars-are-made-2026-guide-4k.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://primelarose.com/blog/primela-rose-dramatic-voice-acting-monologue-pov-watch-page-159/</loc>
+    <lastmod>2026-12-06T17:15:00-08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://primelarose.com/assets/media/day55/primela-rose-primela-rose-dramatic-voice-acting-monologue-pov-watch-page-159-reel.poster.jpg</image:loc>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://primelarose.com/assets/media/day55/primela-rose-primela-rose-dramatic-voice-acting-monologue-pov-watch-page-159-reel.poster.jpg</video:thumbnail_loc>
+      <video:title>"This Changes Everything." — Primela Rose Dramatic Voice Acting POV (#159)</video:title>
+      <video:description>Watch virtual pop star Primela Rose (@primelarose) deliver a 10-second dramatic spoken English voice acting monologue POV (#159) with Whisper transcript and studio pacing notes.</video:description>
+      <video:content_loc>https://primelarose.com/assets/media/day55/primela-rose-primela-rose-dramatic-voice-acting-monologue-pov-watch-page-159-reel.mp4</video:content_loc>
+      <video:duration>10</video:duration>
+      <video:publication_date>2026-12-06T17:15:00-08:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>

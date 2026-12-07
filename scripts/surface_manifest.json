@@ -1,8 +1,8 @@
 {
   "counts": {
-    "web-ai": 68,
+    "web-ai": 69,
     "image-lookbook": 51,
-    "video-watch": 97,
+    "video-watch": 98,
     "news-discover": 8
   },
   "mp4_to_watch_slug": {
@@ -102,7 +102,8 @@
     "/assets/media/day52/primela-rose-east-asian-douyin-abg-60fps-reel-watch-page-155-reel.mp4": "east-asian-douyin-abg-60fps-reel-watch-page-155",
     "/assets/media/day53/primela-rose-ai-girlfriend-mall-shopping-vlog-pov-watch-page-156-reel.mp4": "ai-girlfriend-mall-shopping-vlog-pov-watch-page-156",
     "/assets/media/day53/primela-rose-realistic-asian-ai-girl-1080p-motion-watch-page-157-reel.mp4": "realistic-asian-ai-girl-1080p-motion-watch-page-157",
-    "/assets/media/day54/primela-rose-primela-rose-excited-studio-vlog-voice-pov-watch-page-158-reel.mp4": "primela-rose-excited-studio-vlog-voice-pov-watch-page-158"
+    "/assets/media/day54/primela-rose-primela-rose-excited-studio-vlog-voice-pov-watch-page-158-reel.mp4": "primela-rose-excited-studio-vlog-voice-pov-watch-page-158",
+    "/assets/media/day55/primela-rose-primela-rose-dramatic-voice-acting-monologue-pov-watch-page-159-reel.mp4": "primela-rose-dramatic-voice-acting-monologue-pov-watch-page-159"
   },
   "pages": {
     "100-full-body-4k-lookbook-girls-milestone-2026": {
@@ -1448,6 +1449,18 @@
       "mp4": "/assets/media/day54/primela-rose-primela-rose-excited-studio-vlog-voice-pov-watch-page-158-reel.mp4",
       "poster": "/assets/media/day54/primela-rose-primela-rose-excited-studio-vlog-voice-pov-watch-page-158-reel.poster.jpg",
       "title": "\"I Have So Much to Share With You!\" — Primela Rose Interactive Voice POV (#158)"
+    },
+    "how-ai-singers-and-virtual-pop-stars-are-made-2026-guide": {
+      "surface": "web-ai",
+      "mp4": null,
+      "poster": null,
+      "title": "How AI Singers & Virtual Pop Stars Are Made (2026): Vocal Synthesis, 60fps Lip-Sync & Voice Acting Guide"
+    },
+    "primela-rose-dramatic-voice-acting-monologue-pov-watch-page-159": {
+      "surface": "video-watch",
+      "mp4": "/assets/media/day55/primela-rose-primela-rose-dramatic-voice-acting-monologue-pov-watch-page-159-reel.mp4",
+      "poster": "/assets/media/day55/primela-rose-primela-rose-dramatic-voice-acting-monologue-pov-watch-page-159-reel.poster.jpg",
+      "title": "\"This Changes Everything.\" — Primela Rose Dramatic Voice Acting POV (#159)"
     }
   }
 }
