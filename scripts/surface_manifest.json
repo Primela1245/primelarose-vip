@@ -1,8 +1,8 @@
 {
   "counts": {
-    "web-ai": 71,
+    "web-ai": 72,
     "image-lookbook": 51,
-    "video-watch": 100,
+    "video-watch": 101,
     "news-discover": 8
   },
   "mp4_to_watch_slug": {
@@ -105,7 +105,8 @@
     "/assets/media/day54/primela-rose-primela-rose-excited-studio-vlog-voice-pov-watch-page-158-reel.mp4": "primela-rose-excited-studio-vlog-voice-pov-watch-page-158",
     "/assets/media/day55/primela-rose-primela-rose-dramatic-voice-acting-monologue-pov-watch-page-159-reel.mp4": "primela-rose-dramatic-voice-acting-monologue-pov-watch-page-159",
     "/assets/media/day56/primela-rose-primela-rose-kawaii-japanese-anime-voice-pov-watch-page-160-reel.mp4": "primela-rose-kawaii-japanese-anime-voice-pov-watch-page-160",
-    "/assets/media/day57/primela-rose-primela-rose-emotional-apology-voice-acting-pov-watch-page-161-reel.mp4": "primela-rose-emotional-apology-voice-acting-pov-watch-page-161"
+    "/assets/media/day57/primela-rose-primela-rose-emotional-apology-voice-acting-pov-watch-page-161-reel.mp4": "primela-rose-emotional-apology-voice-acting-pov-watch-page-161",
+    "/assets/media/day58/primela-rose-primela-rose-summer-beach-dance-rhythm-voice-pov-watch-page-162-reel.mp4": "primela-rose-summer-beach-dance-rhythm-voice-pov-watch-page-162"
   },
   "pages": {
     "100-full-body-4k-lookbook-girls-milestone-2026": {
@@ -1487,6 +1488,18 @@
       "mp4": "/assets/media/day57/primela-rose-primela-rose-emotional-apology-voice-acting-pov-watch-page-161-reel.mp4",
       "poster": "/assets/media/day57/primela-rose-primela-rose-emotional-apology-voice-acting-pov-watch-page-161-reel.poster.jpg",
       "title": "\"I'm Sorry...\" — Primela Rose Emotional Anime Voice Acting POV (#161)"
+    },
+    "best-ai-music-videos-and-virtual-pop-star-dance-reels-2026": {
+      "surface": "web-ai",
+      "mp4": null,
+      "poster": null,
+      "title": "Best AI Music Videos & Virtual Pop Star Dance Reels (2026): 60fps Choreography, Summer Beach MVs & Vocal Sync"
+    },
+    "primela-rose-summer-beach-dance-rhythm-voice-pov-watch-page-162": {
+      "surface": "video-watch",
+      "mp4": "/assets/media/day58/primela-rose-primela-rose-summer-beach-dance-rhythm-voice-pov-watch-page-162-reel.mp4",
+      "poster": "/assets/media/day58/primela-rose-primela-rose-summer-beach-dance-rhythm-voice-pov-watch-page-162-reel.poster.jpg",
+      "title": "\"Let's Dance on the Beach! Feel the Rhythm, Meow!\" — Primela Rose Summer POV (#162)"
     }
   }
 }
