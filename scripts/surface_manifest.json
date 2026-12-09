@@ -1,8 +1,8 @@
 {
   "counts": {
-    "web-ai": 70,
+    "web-ai": 71,
     "image-lookbook": 51,
-    "video-watch": 99,
+    "video-watch": 100,
     "news-discover": 8
   },
   "mp4_to_watch_slug": {
@@ -91,7 +91,7 @@
     "/assets/media/day40/primela-rose-shibuya-halloween-harley-quinn-spider-girl-cosplay-4k-2026-reel.mp4": "shibuya-halloween-harley-quinn-spider-girl-cosplay-4k-2026",
     "/assets/media/day8/primela-rose-sony-headphones-pink-ribbon-floral-studio-singer.mp4": "sony-headphones-pink-ribbon-floral-ai-singer-studio-vocals",
     "/assets/media/day35/primela-rose-trapped-in-my-mind-cyberpunk-synth-pop-ai-singer-reel.mp4": "trapped-in-my-mind-cyberpunk-synth-pop-ai-singer-2026",
-    "/assets/media/day31/primela-rose-uncensored-ai-singer-hyperpop-egirl-rap-studio-reel.mp4": "uncensored-ai-singer-hyperpop-egirl-rap-fanvue-vip-2026",
+    "/assets/media/day31/primela-rose-exclusive-ai-singer-hyperpop-egirl-rap-studio-reel.mp4": "uncensored-ai-singer-hyperpop-egirl-rap-fanvue-vip-2026",
     "/assets/media/day47/primela-rose-vice-city-six-stars-gta6-lucia-ai-girl-singer-2026-reel.mp4": "vice-city-six-stars-gta6-lucia-ai-girl-singer-2026",
     "/assets/media/day43/primela-rose-weekend-candy-kpop-bubblegum-pop-ai-girl-singer-2026-reel.mp4": "weekend-candy-kpop-bubblegum-pop-ai-girl-singer-2026",
     "/assets/media/day33/primela-rose-weekend-candy-kpop-jpop-ai-singer-studio-reel.mp4": "weekend-candy-kpop-jpop-ai-singer-studio-session-2026",
@@ -104,7 +104,8 @@
     "/assets/media/day53/primela-rose-realistic-asian-ai-girl-1080p-motion-watch-page-157-reel.mp4": "realistic-asian-ai-girl-1080p-motion-watch-page-157",
     "/assets/media/day54/primela-rose-primela-rose-excited-studio-vlog-voice-pov-watch-page-158-reel.mp4": "primela-rose-excited-studio-vlog-voice-pov-watch-page-158",
     "/assets/media/day55/primela-rose-primela-rose-dramatic-voice-acting-monologue-pov-watch-page-159-reel.mp4": "primela-rose-dramatic-voice-acting-monologue-pov-watch-page-159",
-    "/assets/media/day56/primela-rose-primela-rose-kawaii-japanese-anime-voice-pov-watch-page-160-reel.mp4": "primela-rose-kawaii-japanese-anime-voice-pov-watch-page-160"
+    "/assets/media/day56/primela-rose-primela-rose-kawaii-japanese-anime-voice-pov-watch-page-160-reel.mp4": "primela-rose-kawaii-japanese-anime-voice-pov-watch-page-160",
+    "/assets/media/day57/primela-rose-primela-rose-emotional-apology-voice-acting-pov-watch-page-161-reel.mp4": "primela-rose-emotional-apology-voice-acting-pov-watch-page-161"
   },
   "pages": {
     "100-full-body-4k-lookbook-girls-milestone-2026": {
@@ -1309,8 +1310,8 @@
     },
     "uncensored-ai-singer-hyperpop-egirl-rap-fanvue-vip-2026": {
       "surface": "video-watch",
-      "mp4": "/assets/media/day31/primela-rose-uncensored-ai-singer-hyperpop-egirl-rap-studio-reel.mp4",
-      "poster": "/assets/media/day31/primela-rose-uncensored-ai-singer-hyperpop-egirl-rap-studio-reel.poster.jpg",
+      "mp4": "/assets/media/day31/primela-rose-exclusive-ai-singer-hyperpop-egirl-rap-studio-reel.mp4",
+      "poster": "/assets/media/day31/primela-rose-exclusive-ai-singer-hyperpop-egirl-rap-studio-reel.poster.jpg",
       "title": "Uncensored AI Singer & Hyperpop E-Girl Rap [2026 Studio Session]"
     },
     "vice-city-six-stars-gta6-lucia-ai-girl-singer-2026": {
@@ -1474,6 +1475,18 @@
       "mp4": "/assets/media/day56/primela-rose-primela-rose-kawaii-japanese-anime-voice-pov-watch-page-160-reel.mp4",
       "poster": "/assets/media/day56/primela-rose-primela-rose-kawaii-japanese-anime-voice-pov-watch-page-160-reel.poster.jpg",
       "title": "\"Nyaa~ Desu Ka? Kawaii~\" — Primela Rose Japanese Anime Voice POV (#160)"
+    },
+    "ai-kpop-singers-and-korean-virtual-idols-2026-guide": {
+      "surface": "web-ai",
+      "mp4": null,
+      "poster": null,
+      "title": "AI K-Pop Singers & Korean Virtual Idols (2026): Bilingual Studio Vocals, Choreography & Virtual Pop Groups"
+    },
+    "primela-rose-emotional-apology-voice-acting-pov-watch-page-161": {
+      "surface": "video-watch",
+      "mp4": "/assets/media/day57/primela-rose-primela-rose-emotional-apology-voice-acting-pov-watch-page-161-reel.mp4",
+      "poster": "/assets/media/day57/primela-rose-primela-rose-emotional-apology-voice-acting-pov-watch-page-161-reel.poster.jpg",
+      "title": "\"I'm Sorry...\" — Primela Rose Emotional Anime Voice Acting POV (#161)"
     }
   }
 }
