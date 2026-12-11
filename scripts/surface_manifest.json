@@ -1,8 +1,8 @@
 {
   "counts": {
-    "web-ai": 73,
+    "web-ai": 74,
     "image-lookbook": 51,
-    "video-watch": 102,
+    "video-watch": 103,
     "news-discover": 8
   },
   "mp4_to_watch_slug": {
@@ -107,7 +107,8 @@
     "/assets/media/day56/primela-rose-primela-rose-kawaii-japanese-anime-voice-pov-watch-page-160-reel.mp4": "primela-rose-kawaii-japanese-anime-voice-pov-watch-page-160",
     "/assets/media/day57/primela-rose-primela-rose-emotional-apology-voice-acting-pov-watch-page-161-reel.mp4": "primela-rose-emotional-apology-voice-acting-pov-watch-page-161",
     "/assets/media/day58/primela-rose-primela-rose-summer-beach-dance-rhythm-voice-pov-watch-page-162-reel.mp4": "primela-rose-summer-beach-dance-rhythm-voice-pov-watch-page-162",
-    "/assets/media/day59/primela-rose-primela-rose-now-smile-happy-studio-voice-pov-watch-page-163-reel.mp4": "primela-rose-now-smile-happy-studio-voice-pov-watch-page-163"
+    "/assets/media/day59/primela-rose-primela-rose-now-smile-happy-studio-voice-pov-watch-page-163-reel.mp4": "primela-rose-now-smile-happy-studio-voice-pov-watch-page-163",
+    "/assets/media/day60/primela-rose-primela-rose-virtual-pop-star-1080p-studio-motion-watch-page-164-reel.mp4": "primela-rose-virtual-pop-star-1080p-studio-motion-watch-page-164"
   },
   "pages": {
     "100-full-body-4k-lookbook-girls-milestone-2026": {
@@ -1513,6 +1514,18 @@
       "mp4": "/assets/media/day59/primela-rose-primela-rose-now-smile-happy-studio-voice-pov-watch-page-163-reel.mp4",
       "poster": "/assets/media/day59/primela-rose-primela-rose-now-smile-happy-studio-voice-pov-watch-page-163-reel.poster.jpg",
       "title": "\"Now, Smile. Feeling So Happy Here.\" — Primela Rose Voice POV (#163)"
+    },
+    "hatsune-miku-vs-primela-rose-virtual-pop-star-ai-singer-2026": {
+      "surface": "web-ai",
+      "mp4": null,
+      "poster": null,
+      "title": "Hatsune Miku vs. Primela Rose (2026): Classic Vocaloid Icon vs. Photorealistic 60fps AI Singer"
+    },
+    "primela-rose-virtual-pop-star-1080p-studio-motion-watch-page-164": {
+      "surface": "video-watch",
+      "mp4": "/assets/media/day60/primela-rose-primela-rose-virtual-pop-star-1080p-studio-motion-watch-page-164-reel.mp4",
+      "poster": "/assets/media/day60/primela-rose-primela-rose-virtual-pop-star-1080p-studio-motion-watch-page-164-reel.poster.jpg",
+      "title": "Virtual Pop Star 1080p Studio Motion Reel (#164) — Photorealistic Douyin & Idol Showcase"
     }
   }
 }
