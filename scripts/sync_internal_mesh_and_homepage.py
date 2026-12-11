@@ -232,12 +232,8 @@ def main():
                 updated_count += 1
             continue
         if "<!-- START_INTERNAL_CROSS_LINK_MESH -->" in ptxt:
-            new_ptxt = re.sub(
-                r"<!-- START_INTERNAL_CROSS_LINK_MESH -->[\s\S]*?<!-- END_INTERNAL_CROSS_LINK_MESH -->",
-                mesh_block,
-                ptxt,
-                count=1,
-            )
+            # FREEZE existing published pages (Dec 10, 2026 rule): NEVER rewrite existing ranking pages daily!
+            continue
         elif '<section class="mt-14 pt-8 border-t border-white/10">' in ptxt:
             new_ptxt = ptxt.replace(
                 '<section class="mt-14 pt-8 border-t border-white/10">',
