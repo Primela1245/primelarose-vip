@@ -4,13 +4,13 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://primelarose.com/</loc>
-    <lastmod>2026-12-11T11:25:00-08:00</lastmod>
+    <lastmod>2026-12-12T13:20:00-08:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://primelarose.com/blog/</loc>
-    <lastmod>2026-12-11T11:25:00-08:00</lastmod>
+    <lastmod>2026-12-12T13:20:00-08:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -4934,6 +4934,33 @@
       <video:content_loc>https://primelarose.com/assets/media/day60/primela-rose-primela-rose-virtual-pop-star-1080p-studio-motion-watch-page-164-reel.mp4</video:content_loc>
       <video:duration>6</video:duration>
       <video:publication_date>2026-12-11T11:25:00-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://primelarose.com/blog/kda-vs-primela-rose-virtual-kpop-ai-singer-2026/</loc>
+    <lastmod>2026-12-12T13:20:00-08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://primelarose.com/assets/media/lookbook/kda-vs-primela-rose-virtual-kpop-ai-singer-2026-4k.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://primelarose.com/blog/primela-rose-kpop-virtual-idol-1080p-studio-reel-watch-page-165/</loc>
+    <lastmod>2026-12-12T13:20:00-08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://primelarose.com/assets/media/day61/primela-rose-primela-rose-kpop-virtual-idol-1080p-studio-reel-watch-page-165-reel.poster.jpg</image:loc>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://primelarose.com/assets/media/day61/primela-rose-primela-rose-kpop-virtual-idol-1080p-studio-reel-watch-page-165-reel.poster.jpg</video:thumbnail_loc>
+      <video:title>Virtual K-Pop Idol 1080p Studio Reel (#165) — Supersampled Douyin &amp; Pop Star Showcase</video:title>
+      <video:description>Watch virtual K-Pop idol Primela Rose (@primelarose) in her supersampled 1080x1920 9:16 studio motion reel (#165) — our 104th dedicated Watch Page.</video:description>
+      <video:content_loc>https://primelarose.com/assets/media/day61/primela-rose-primela-rose-kpop-virtual-idol-1080p-studio-reel-watch-page-165-reel.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-12T13:20:00-08:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
