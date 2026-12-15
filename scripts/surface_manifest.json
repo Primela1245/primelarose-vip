@@ -1,8 +1,8 @@
 {
   "counts": {
-    "web-ai": 76,
+    "web-ai": 77,
     "image-lookbook": 51,
-    "video-watch": 105,
+    "video-watch": 106,
     "news-discover": 8
   },
   "mp4_to_watch_slug": {
@@ -110,7 +110,8 @@
     "/assets/media/day59/primela-rose-primela-rose-now-smile-happy-studio-voice-pov-watch-page-163-reel.mp4": "primela-rose-now-smile-happy-studio-voice-pov-watch-page-163",
     "/assets/media/day60/primela-rose-primela-rose-virtual-pop-star-1080p-studio-motion-watch-page-164-reel.mp4": "primela-rose-virtual-pop-star-1080p-studio-motion-watch-page-164",
     "/assets/media/day61/primela-rose-primela-rose-kpop-virtual-idol-1080p-studio-reel-watch-page-165-reel.mp4": "primela-rose-kpop-virtual-idol-1080p-studio-reel-watch-page-165",
-    "/assets/media/day62/primela-rose-primela-rose-virtual-idol-vtuber-1080p-studio-reel-watch-page-166-reel.mp4": "primela-rose-virtual-idol-vtuber-1080p-studio-reel-watch-page-166"
+    "/assets/media/day62/primela-rose-primela-rose-virtual-idol-vtuber-1080p-studio-reel-watch-page-166-reel.mp4": "primela-rose-virtual-idol-vtuber-1080p-studio-reel-watch-page-166",
+    "/assets/media/day63/primela-rose-primela-rose-ai-kpop-idol-naevis-style-1080p-reel-watch-page-167-reel.mp4": "primela-rose-ai-kpop-idol-naevis-style-1080p-reel-watch-page-167"
   },
   "pages": {
     "100-full-body-4k-lookbook-girls-milestone-2026": {
@@ -1552,6 +1553,18 @@
       "mp4": "/assets/media/day62/primela-rose-primela-rose-virtual-idol-vtuber-1080p-studio-reel-watch-page-166-reel.mp4",
       "poster": "/assets/media/day62/primela-rose-primela-rose-virtual-idol-vtuber-1080p-studio-reel-watch-page-166-reel.poster.jpg",
       "title": "Virtual Idol & AI Singer 1080p Studio Reel (#166) — Photorealistic Douyin Showcase"
+    },
+    "mave-naevis-vs-primela-rose-kpop-ai-idols-2026": {
+      "surface": "web-ai",
+      "mp4": null,
+      "poster": null,
+      "title": "MAVE: & Naevis (aespa) vs. Primela Rose (2026): Corporate K-Pop AI Idols vs. Independent Singer"
+    },
+    "primela-rose-ai-kpop-idol-naevis-style-1080p-reel-watch-page-167": {
+      "surface": "video-watch",
+      "mp4": "/assets/media/day63/primela-rose-primela-rose-ai-kpop-idol-naevis-style-1080p-reel-watch-page-167-reel.mp4",
+      "poster": "/assets/media/day63/primela-rose-primela-rose-ai-kpop-idol-naevis-style-1080p-reel-watch-page-167-reel.poster.jpg",
+      "title": "AI K-Pop Idol 1080p Studio Motion Reel (#167) — Photorealistic Douyin Showcase"
     }
   }
 }
