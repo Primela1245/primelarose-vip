@@ -108,20 +108,21 @@ def _head_shell(title: str, desc: str, keywords: str, slug: str, og_type: str, o
         <span>Primela Rose <span class="text-rose-500">🌸</span></span>
       </a>
       <div class="flex items-center gap-2 sm:gap-4 text-xs sm:text-sm font-semibold">
-        <a href="/blog/" class="px-3 py-1.5 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 text-gray-200">📝 All Guides</a>
-        <a href="https://fanvue.com/primelarose" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full bg-gradient-to-r from-rose-600 to-pink-600 text-white font-bold neon-glow">🔓 VIP Vault ($9.99)</a>
+        <a href="/blog/?surface=video-watch" class="px-3 py-1.5 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 text-gray-200">🎤 Music</a>
+        <a href="/blog/" class="px-3 py-1.5 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 text-gray-200">📝 Guides</a>
+        <a href="/about/" class="px-4 py-2 rounded-full bg-gradient-to-r from-rose-600 to-pink-600 text-white font-bold neon-glow">✨ Official Links</a>
       </div>
     </div>
   </header>"""
 
 
 def _fanvue_bar() -> str:
-    return """    <div data-fanvue-cta="above-fold-bar" class="my-6 p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-rose-600/20 via-pink-600/15 to-purple-600/20 border border-rose-500/40 flex flex-col sm:flex-row items-center justify-between gap-4">
+    return """    <div data-artist-cta="studio-bar" class="my-6 p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-rose-600/15 via-pink-600/10 to-purple-600/15 border border-rose-500/30 flex flex-col sm:flex-row items-center justify-between gap-4">
       <div>
-        <p class="text-sm font-display font-bold text-white">🔓 Unlock 100+ Exclusive Full-Body 4K Sets &amp; Extended HD Videos</p>
-        <p class="text-xs text-gray-300 mt-0.5">Flat $9.99/month on Primela Rose’s Official Fanvue VIP Vault — zero $40 PPV DM upsells.</p>
+        <p class="text-sm font-display font-bold text-white">🎤 Explore Primela Rose’s Official Music, Tutorials &amp; Verified Channels</p>
+        <p class="text-xs text-gray-300 mt-0.5">Stream studio singing sessions, ComfyUI lip-sync guides, and 4K cosplay lookbooks directly on primelarose.com.</p>
       </div>
-      <a href="https://fanvue.com/primelarose" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full bg-rose-600 hover:bg-rose-500 text-white text-xs sm:text-sm font-extrabold whitespace-nowrap shadow-lg">Unlock VIP Vault →</a>
+      <a href="/about/" class="px-5 py-2.5 rounded-full bg-rose-600 hover:bg-rose-500 text-white text-xs sm:text-sm font-extrabold whitespace-nowrap shadow-lg">Official Artist Hub →</a>
     </div>"""
 
 
@@ -253,7 +254,7 @@ def render_image_lookbook_page(slug: str, title: str, h1: str, desc: str, keywor
             "creditText": "Primela Rose (@primelarose)",
             "copyrightNotice": "© 2026 Primela Rose (primelarose.com)",
             "license": f"{SITE}/",
-            "acquireLicensePage": "https://fanvue.com/primelarose",
+            "acquireLicensePage": f"{SITE}/about/",
             "creator": {"@type": "Person", "name": "Primela Rose", "url": f"{SITE}/"},
         },
         {
@@ -379,9 +380,9 @@ def render_video_watch_page(slug: str, title: str, h1: str, desc: str, keywords:
         <p>{transcript_or_notes}</p>
       </div>
 
-      <div data-fanvue-cta="watch-bar" class="p-4 rounded-2xl bg-gradient-to-r from-rose-600/20 via-pink-600/15 to-purple-600/20 border border-rose-500/40 flex flex-col sm:flex-row items-center justify-between gap-3">
-        <p class="text-xs sm:text-sm font-display font-bold text-white">🔓 Watch Extended Uncut HD Videos &amp; 100+ 4K Sets ($9.99/Mo Flat — Zero PPV Locks)</p>
-        <a href="https://fanvue.com/primelarose" target="_blank" rel="noopener noreferrer" class="px-5 py-2 rounded-full bg-rose-600 hover:bg-rose-500 text-white text-xs font-extrabold whitespace-nowrap shadow-lg">Unlock VIP Vault →</a>
+      <div data-artist-cta="watch-bar" class="p-4 rounded-2xl bg-gradient-to-r from-rose-600/15 via-pink-600/10 to-purple-600/15 border border-rose-500/30 flex flex-col sm:flex-row items-center justify-between gap-3">
+        <p class="text-xs sm:text-sm font-display font-bold text-white">🎤 Explore All Studio Singing Performances, Lyrics &amp; Verified Social Channels</p>
+        <a href="/about/" class="px-5 py-2 rounded-full bg-rose-600 hover:bg-rose-500 text-white text-xs font-extrabold whitespace-nowrap shadow-lg">Official Artist Links →</a>
       </div>
 
       <nav class="pt-2 flex flex-wrap items-center gap-3 text-xs font-bold">
