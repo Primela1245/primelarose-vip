@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" data-page-type="web-ai" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InfiniteTalk Audio Scale Settings (2026): Best Singing Lip-Sync Guide</title>
+  <meta name="description" content="Tested 2026 InfiniteTalk audio_scale values for ComfyUI WanVideoWrapper singing videos: exact ranges for quiet verses, belting choruses, 544x960 resolution sweet spot, and preventing mouth artifacts.">
+  <meta name="keywords" content="infinitetalk audio scale settings, infinitetalk singing settings, comfyui infinitetalk 544x960, best audio_scale for singing, wanvideowrapper lip sync">
+  <link rel="canonical" href="https://primelarose.com/blog/infinitetalk-audio-scale-settings-guide-singing-lip-sync-2026/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="InfiniteTalk Audio Scale Settings (2026): Best Singing Lip-Sync Guide">
+  <meta property="og:description" content="Tested 2026 InfiniteTalk audio_scale values for ComfyUI WanVideoWrapper singing videos: exact ranges for quiet verses, belting choruses, 544x960 resolution sweet spot, and preventing mouth artifacts.">
+  <meta property="og:url" content="https://primelarose.com/blog/infinitetalk-audio-scale-settings-guide-singing-lip-sync-2026/">
+  <meta property="og:image" content="https://primelarose.com/assets/media/lookbook/infinitetalk-audio-scale-settings-guide-singing-lip-sync-2026-4k.jpg">
+  <meta property="og:image:width" content="1080">
+  <meta property="og:image:height" content="1920">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="InfiniteTalk Audio Scale Settings (2026): Best Singing Lip-Sync Guide">
+  <meta name="twitter:description" content="Tested 2026 InfiniteTalk audio_scale values for ComfyUI WanVideoWrapper singing videos: exact ranges for quiet verses, belting choruses, 544x960 resolution sweet spot, and preventing mouth artifacts.">
+  <meta name="twitter:image" content="https://primelarose.com/assets/media/lookbook/infinitetalk-audio-scale-settings-guide-singing-lip-sync-2026-4k.jpg">
+  <link rel="icon" type="image/jpeg" href="/assets/favicon.jpg">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'], display: ['"Outfit"', 'sans-serif'] },
+          colors: { rose: { 400: '#fb7185', 500: '#f43f5e', 600: '#e11d48' }, dark: { 950: '#050508', 900: '#09090f', 800: '#11111c' } }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { background-color: #050508; color: #f3f4f6; margin: 0; overflow-x: hidden; }
+    .glass-nav { background: rgba(9, 9, 15, 0.82); backdrop-filter: blur(20px); border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .glass-card { background: linear-gradient(165deg, rgba(22,22,35,0.88) 0%, rgba(12,12,20,0.95) 100%); border: 1px solid rgba(255,255,255,0.1); }
+    .neon-glow { box-shadow: 0 0 32px -6px rgba(244, 63, 94, 0.65); }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"InfiniteTalk Audio Scale Settings (2026): Best ComfyUI Lip-Sync Values & 544×960 Singing Guide","description":"Tested 2026 InfiniteTalk audio_scale values for ComfyUI WanVideoWrapper singing videos: exact ranges for quiet verses, belting choruses, 544x960 resolution sweet spot, and preventing mouth artifacts.","image":["https://primelarose.com/assets/media/lookbook/infinitetalk-audio-scale-settings-guide-singing-lip-sync-2026-4k.jpg"],"datePublished":"2026-12-15T17:10:00-08:00","dateModified":"2026-12-15T17:10:00-08:00","author":{"@type":"Person","name":"Primela Rose","url":"https://primelarose.com/"},"publisher":{"@type":"Organization","name":"Primela Rose Official","logo":{"@type":"ImageObject","url":"https://primelarose.com/assets/avatar.jpg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://primelarose.com/blog/infinitetalk-audio-scale-settings-guide-singing-lip-sync-2026/"},"keywords":"infinitetalk audio scale settings, infinitetalk singing settings, comfyui infinitetalk 544x960, best audio_scale for singing, wanvideowrapper lip sync"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the best InfiniteTalk audio_scale for singing videos?","acceptedAnswer":{"@type":"Answer","text":"For a single-pass singing render in ComfyUI InfiniteTalk, audio_scale 1.00 to 1.10 produces the cleanest balance of expressive syllable timing and realistic jaw physics. Use 0.85–0.95 for soft verses and 1.15–1.25 only for loud chorus belts."}},{"@type":"Question","name":"What Width and Height should I use for vertical 9:16 InfiniteTalk in ComfyUI?","acceptedAnswer":{"@type":"Answer","text":"544 width × 960 height is the optimal sub-1024 sweet spot: both dimensions are divisible by 16, VRAM stays manageable on consumer GPUs, and facial details remain razor-sharp for 1080×1920 upscaling."}},{"@type":"Question","name":"Why does my InfiniteTalk character's mouth twitch during silence or instrumental breaks?","acceptedAnswer":{"@type":"Answer","text":"Background drum transients or trailing room noise in unseparated audio files can falsely trigger jaw movement. Running vocal separation (or trimming trailing silence with a 0.2s fade-out) and lowering audio_scale to ~0.90 fixes silence twitching."}},{"@type":"Question","name":"Should I pass full mixed music or isolated vocals into InfiniteTalk?","acceptedAnswer":{"@type":"Answer","text":"Isolated clean vocal stems yield dramatically cleaner lip-sync than dense full-mix instrumentals, because bass drops and cymbals will not hijack lip openings; you then mux the full stereo master back onto the rendered video."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Primela Rose","item":"https://primelarose.com/"},{"@type":"ListItem","position":2,"name":"2026 Guides","item":"https://primelarose.com/blog/"},{"@type":"ListItem","position":3,"name":"InfiniteTalk Audio Scale Settings (2026): Best ComfyUI Lip-Sync Values & 544×960 Singing Guide","item":"https://primelarose.com/blog/infinitetalk-audio-scale-settings-guide-singing-lip-sync-2026/"}]}</script>
+</head>
+<body class="relative selection:bg-rose-500 selection:text-white pb-24">
+  <header class="sticky top-0 z-40 glass-nav">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between gap-2">
+      <a href="/" class="flex items-center gap-2.5 text-white font-display font-extrabold text-base sm:text-lg">
+        <img src="https://primelarose.com/assets/avatar.jpg" alt="Primela Rose Official" class="w-9 h-9 rounded-full object-cover border-2 border-rose-500">
+        <span>Primela Rose <span class="text-rose-500">🌸</span></span>
+      </a>
+      <div class="flex items-center gap-2 sm:gap-4 text-xs sm:text-sm font-semibold">
+        <a href="/blog/" class="px-3 py-1.5 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 text-gray-200">📝 All Guides</a>
+        <a href="https://fanvue.com/primelarose" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full bg-gradient-to-r from-rose-600 to-pink-600 text-white font-bold neon-glow">🔓 VIP Vault ($9.99)</a>
+      </div>
+    </div>
+  </header>
+  <article class="max-w-4xl mx-auto px-4 py-8">
+    <div class="mb-3 flex flex-wrap items-center gap-2 text-xs font-bold uppercase tracking-wider text-rose-400">
+      <a href="/blog/" class="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-gray-300">← All Guides</a>
+      <span class="px-3 py-1 rounded-full bg-rose-500/15 border border-rose-500/30">🎛️ 2026 COMFYUI INFINITETALK GUIDE</span>
+      <time datetime="2026-12-15" class="text-gray-400">Dec 15, 2026</time>
+    </div>
+    <h1 class="text-2xl sm:text-4xl font-display font-extrabold text-white leading-tight mb-6">InfiniteTalk Audio Scale Settings (2026): Best ComfyUI Lip-Sync Values &amp; 544×960 Singing Guide</h1>
+
+    <blockquote class="glass-card rounded-3xl p-6 border-l-4 border-rose-500 mb-6 text-sm sm:text-base text-gray-200 leading-relaxed">
+      <div class="text-xs font-extrabold uppercase tracking-wider text-rose-400 mb-2">✨ Quick Summary</div>
+      For singing videos in ComfyUI InfiniteTalk (WanVideoWrapper), the optimal single-run audio_scale sweet spot is 1.00 to 1.10 at a vertical 544×960 resolution (divisible by 16 and safely under 1024px for sharp facial detail without OOM crashes). Quiet verses, whisper intros, and soft instrumental grooves look most natural at 0.85–0.95, while high-energy pop or anime-rock chorus belts peak cleanly at 1.15–1.25. Pushing audio_scale above 1.35 commonly causes exaggerated jaw stretching, teeth flickering, or warped braces and lips during loud vocal peaks.
+    </blockquote>
+
+        <div data-fanvue-cta="above-fold-bar" class="my-6 p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-rose-600/20 via-pink-600/15 to-purple-600/20 border border-rose-500/40 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>
+        <p class="text-sm font-display font-bold text-white">🔓 Unlock 100+ Exclusive Full-Body 4K Sets &amp; Extended HD Videos</p>
+        <p class="text-xs text-gray-300 mt-0.5">Flat $9.99/month on Primela Rose’s Official Fanvue VIP Vault — zero $40 PPV DM upsells.</p>
+      </div>
+      <a href="https://fanvue.com/primelarose" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full bg-rose-600 hover:bg-rose-500 text-white text-xs sm:text-sm font-extrabold whitespace-nowrap shadow-lg">Unlock VIP Vault →</a>
+    </div>
+
+    <figure class="glass-card rounded-3xl overflow-hidden max-w-[440px] mx-auto my-6">
+      <img id="primary-lookbook-image" src="https://primelarose.com/assets/media/lookbook/infinitetalk-audio-scale-settings-guide-singing-lip-sync-2026-4k.jpg" alt="InfiniteTalk Audio Scale Settings (2026): Best ComfyUI Lip-Sync Values &amp; 544×960 Singing Guide — Primela Rose (@primelarose)" width="1080" height="1920" fetchpriority="high" class="w-full h-auto block">
+      <figcaption class="px-4 py-3 text-xs text-gray-300 text-center flex items-center justify-between gap-2">
+        <span>📸 Official 4K Reference Portrait</span>
+        <a href="/blog/primela-rose-infinitetalk-60fps-lip-sync-1080p-studio-reel-watch-page-168/" class="text-rose-400 font-bold hover:underline">▶ Watch 60fps Video →</a>
+      </figcaption>
+    </figure>
+
+    <div class="glass-card rounded-3xl overflow-hidden my-8 overflow-x-auto">
+      <table class="w-full text-left text-xs sm:text-sm">
+        <thead class="bg-white/5 text-rose-300 uppercase text-xs"><tr><th class="py-3.5 px-4 border-b border-white/10 font-bold">Song Section / Vocal Energy</th><th class="py-3.5 px-4 border-b border-white/10 font-bold">Recommended audio_scale</th><th class="py-3.5 px-4 border-b border-white/10 font-bold">Visual Mouth &amp; Head Motion Result</th></tr></thead>
+        <tbody class="divide-y divide-white/10"><tr class="hover:bg-white/[0.02]"><td class="py-3.5 px-4 font-bold text-white">Instrumental Intro / Soft Groove</td><td class="py-3.5 px-4 text-gray-300">0.85 – 0.92</td><td class="py-3.5 px-4 text-gray-300">Natural breathing, relaxed closed lips, subtle micro-blinks without twitching</td></tr><tr class="hover:bg-white/[0.02]"><td class="py-3.5 px-4 font-bold text-white">Soft Verse / Breath-Heavy Vocals</td><td class="py-3.5 px-4 text-gray-300">0.95 – 1.02</td><td class="py-3.5 px-4 text-gray-300">Crisp syllable timing with zero cheek distortion on intimate close-ups</td></tr><tr class="hover:bg-white/[0.02]"><td class="py-3.5 px-4 font-bold text-white">Mid-Tempo Pop / R&amp;B Verse (All-Round Default)</td><td class="py-3.5 px-4 text-gray-300">1.00 – 1.10</td><td class="py-3.5 px-4 text-gray-300">Best single-pass middle ground for full 30–60s singing clips</td></tr><tr class="hover:bg-white/[0.02]"><td class="py-3.5 px-4 font-bold text-white">High-Energy Chorus Belt / Anime Rock Hook</td><td class="py-3.5 px-4 text-gray-300">1.15 – 1.25</td><td class="py-3.5 px-4 text-gray-300">Expressive open vowels and stronger head rhythm locked to vocal peaks</td></tr><tr class="hover:bg-white/[0.02]"><td class="py-3.5 px-4 font-bold text-white">Overdriven Warning Zone (&gt;1.35)</td><td class="py-3.5 px-4 text-gray-300">Avoid (&gt;1.35)</td><td class="py-3.5 px-4 text-gray-300">Jaw over-extension, teeth/braces shimmer, and sudden lip snap artifacts</td></tr></tbody>
+      </table>
+    </div>
+
+    <div class="space-y-6"><section class="glass-card rounded-3xl p-6 sm:p-8"><h2 class="text-xl sm:text-2xl font-display font-bold text-white mb-3">Why 544 × 960 Is the Sub-1024 ComfyUI Resolution Sweet Spot for 9:16 Videos</h2><p class="text-sm sm:text-base text-gray-300 leading-relaxed">Many creators render vertical InfiniteTalk videos at 720×1280 and immediately run into 12GB VRAM slowdowns or waxy skin smoothing. Setting Width = 544 and Height = 960 keeps both dimensions evenly divisible by 16 while staying strictly sub-1024 — rendering up to 2× faster on an RTX 3060/4070 while preserving crisp eye catchlights, eyelashes, and mouth geometry that upscale cleanly to 1080×1920 with Lanczos or Topaz Video AI. You can see our studio results in action on the <a href='/blog/ai-singer-singing-girl-virtual-pop-star-primela-rose/' class='text-rose-400 underline'>AI Singing Girl Studio Vocal Performance</a> and <a href='/blog/primela-rose-infinitetalk-60fps-lip-sync-1080p-studio-reel-watch-page-168/' class='text-rose-400 underline'>1080p Studio Motion Demo (#168)</a>.</p></section>
+<section class="glass-card rounded-3xl p-6 sm:p-8"><h2 class="text-xl sm:text-2xl font-display font-bold text-white mb-3">How to Prevent Lip Flicker, Silence Twitching &amp; Ending Artifacts</h2><p class="text-sm sm:text-base text-gray-300 leading-relaxed">Three workflow habits fix 90% of InfiniteTalk lip-sync glitches before you ever touch a prompt: (1) Separate and pass a clean dry vocal stem (or gently de-reverb loud music mixes) so snare drums do not trigger false jaw bounces; (2) Trim trailing dead silence and add a clean 0.2-second audio fade-out at the end of your WAV/MP3 so the model does not hallucinate random mouth twitches after the final lyric; and (3) Use smooth sub-pixel affine camera pans instead of heavy motion prompts when compositing final 1080×1920 exports, as detailed in our <a href='/blog/how-ai-singers-and-virtual-pop-stars-are-made-2026-guide/' class='text-rose-400 underline'>How AI Singers Are Made (2026 Workflow Guide)</a>.</p></section>
+<section class="glass-card rounded-3xl p-6 sm:p-8"><h2 class="text-xl sm:text-2xl font-display font-bold text-white mb-3">Per-Section Timestamp Tuning vs. Single-Pass Rendering</h2><p class="text-sm sm:text-base text-gray-300 leading-relaxed">If your track shifts sharply from a soft piano verse to a loud J-Rock or K-Pop chorus, split the audio at natural bar boundaries and render the quiet verse at audio_scale = 0.95 and the chorus at 1.18, then cross-cut with smooth camera framing. If rendering the full clip in a single pass, lock audio_scale to 1.05 and keep negative prompts focused on preventing distorted teeth, double chins, and jittery head snaps. All studio demos on <a href='/about/' class='text-rose-400 underline'>primelarose.com</a> are transparently documented under our <a href='/privacy/' class='text-rose-400 underline'>AI Artist &amp; Workflow Disclosure</a> and mirrored on our <a href='https://rumble.com/c/c-8000070' target='_blank' rel='me noopener' class='text-rose-400 underline'>Official Rumble Channel</a>.</p></section></div>
+
+    <section class="mt-12 pt-8 border-t border-white/10">
+      <h2 class="text-2xl font-display font-bold text-white mb-5">Frequently Asked Questions</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4"><div class="p-5 rounded-2xl glass-card"><h3 class="font-display font-bold text-white text-base mb-2"><span class="text-rose-400">Q.</span> What is the best InfiniteTalk audio_scale for singing videos?</h3><p class="text-sm text-gray-300 leading-relaxed">For a single-pass singing render in ComfyUI InfiniteTalk, audio_scale 1.00 to 1.10 produces the cleanest balance of expressive syllable timing and realistic jaw physics. Use 0.85–0.95 for soft verses and 1.15–1.25 only for loud chorus belts.</p></div>
+<div class="p-5 rounded-2xl glass-card"><h3 class="font-display font-bold text-white text-base mb-2"><span class="text-rose-400">Q.</span> What Width and Height should I use for vertical 9:16 InfiniteTalk in ComfyUI?</h3><p class="text-sm text-gray-300 leading-relaxed">544 width × 960 height is the optimal sub-1024 sweet spot: both dimensions are divisible by 16, VRAM stays manageable on consumer GPUs, and facial details remain razor-sharp for 1080×1920 upscaling.</p></div>
+<div class="p-5 rounded-2xl glass-card"><h3 class="font-display font-bold text-white text-base mb-2"><span class="text-rose-400">Q.</span> Why does my InfiniteTalk character&#x27;s mouth twitch during silence or instrumental breaks?</h3><p class="text-sm text-gray-300 leading-relaxed">Background drum transients or trailing room noise in unseparated audio files can falsely trigger jaw movement. Running vocal separation (or trimming trailing silence with a 0.2s fade-out) and lowering audio_scale to ~0.90 fixes silence twitching.</p></div>
+<div class="p-5 rounded-2xl glass-card"><h3 class="font-display font-bold text-white text-base mb-2"><span class="text-rose-400">Q.</span> Should I pass full mixed music or isolated vocals into InfiniteTalk?</h3><p class="text-sm text-gray-300 leading-relaxed">Isolated clean vocal stems yield dramatically cleaner lip-sync than dense full-mix instrumentals, because bass drops and cymbals will not hijack lip openings; you then mux the full stereo master back onto the rendered video.</p></div></div>
+    </section>
+  <!-- START_INTERNAL_CROSS_LINK_MESH -->
+    <section class="my-10 p-6 sm:p-8 rounded-3xl glass-card border-2 border-rose-500/40 bg-gradient-to-br from-rose-950/25 via-dark-900/90 to-dark-950">
+      <div class="flex items-center gap-2 text-rose-400 text-xs font-extrabold uppercase tracking-wider mb-2">
+        <span>🏆 2026 Official Rankings &amp; Related Buyer Guides</span>
+      </div>
+      <h2 class="text-xl sm:text-2xl font-display font-extrabold text-white mb-4">
+        Explore Top-Ranked AI Girl Comparisons, 4K Cosplay &amp; Fanvue Pricing Hubs
+      </h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm font-bold">
+        <a href="/blog/primela-rose-infinitetalk-60fps-lip-sync-1080p-studio-reel-watch-page-168/" class="p-3.5 rounded-2xl bg-white/5 hover:bg-rose-500/20 border border-white/10 hover:border-rose-500/40 text-white transition flex items-center justify-between">
+          <span class="line-clamp-1">🔥 AI Singer 1080p Studio Lip-Sync Motion Demo (#168)</span>
+          <span class="text-rose-400 ml-2 flex-shrink-0">→</span>
+        </a>
+        <a href="/blog/mave-naevis-vs-primela-rose-kpop-ai-idols-2026/" class="p-3.5 rounded-2xl bg-white/5 hover:bg-rose-500/20 border border-white/10 hover:border-rose-500/40 text-white transition flex items-center justify-between">
+          <span class="line-clamp-1">🔥 MAVE &amp; Naevis vs. Primela Rose (2026): K-Pop AI Idols Compared</span>
+          <span class="text-rose-400 ml-2 flex-shrink-0">→</span>
+        </a>
+        <a href="/blog/primela-rose-virtual-idol-vtuber-1080p-studio-reel-watch-page-166/" class="p-3.5 rounded-2xl bg-white/5 hover:bg-rose-500/20 border border-white/10 hover:border-rose-500/40 text-white transition flex items-center justify-between">
+          <span class="line-clamp-1">📖 Virtual Idol &amp; AI Singer 1080p Studio Reel (#166)</span>
+          <span class="text-rose-400 ml-2 flex-shrink-0">→</span>
+        </a>
+        <a href="/blog/primela-rose-kawaii-japanese-anime-voice-pov-watch-page-160/" class="p-3.5 rounded-2xl bg-white/5 hover:bg-rose-500/20 border border-white/10 hover:border-rose-500/40 text-white transition flex items-center justify-between">
+          <span class="line-clamp-1">📖 Kawaii Japanese Anime Voice POV (#160)</span>
+          <span class="text-rose-400 ml-2 flex-shrink-0">→</span>
+        </a>
+        <a href="/blog/douyin-makeup-manhua-lashes-and-braces-ai-girl-4k-2026/" class="p-3.5 rounded-2xl bg-white/5 hover:bg-rose-500/20 border border-white/10 hover:border-rose-500/40 text-white transition flex items-center justify-between">
+          <span class="line-clamp-1">📖 Douyin Makeup, Manhua Lashes &amp; Metallic Braces AI Girl</span>
+          <span class="text-rose-400 ml-2 flex-shrink-0">→</span>
+        </a>
+        <a href="/blog/primela-rose-virtual-pop-star-1080p-studio-motion-watch-page-164/" class="p-3.5 rounded-2xl bg-white/5 hover:bg-rose-500/20 border border-white/10 hover:border-rose-500/40 text-white transition flex items-center justify-between">
+          <span class="line-clamp-1">📖 Virtual Pop Star 1080p Studio Motion Reel (#164)</span>
+          <span class="text-rose-400 ml-2 flex-shrink-0">→</span>
+        </a>
+        <a href="/blog/ai-girl-photo-full-body-4k-portraits/" class="p-3.5 rounded-2xl bg-white/5 hover:bg-rose-500/20 border border-white/10 hover:border-rose-500/40 text-white transition flex items-center justify-between">
+          <span class="line-clamp-1">📸 AI Girl Photo Full Body [80 Uncropped 4K Portraits &amp; Wallpapers]</span>
+          <span class="text-rose-400 ml-2 flex-shrink-0">→</span>
+        </a>
+        <a href="/blog/hot-ai-girls-most-realistic-ai-models-2026/" class="p-3.5 rounded-2xl bg-white/5 hover:bg-rose-500/20 border border-white/10 hover:border-rose-500/40 text-white transition flex items-center justify-between">
+          <span class="line-clamp-1">🔥 Hot AI Girls &amp; Most Realistic AI Models [2026 Ranked #1]</span>
+          <span class="text-rose-400 ml-2 flex-shrink-0">→</span>
+        </a>
+      </div>
+    </section>
+    <!-- END_INTERNAL_CROSS_LINK_MESH -->
+  </article>
+  <footer class="max-w-5xl mx-auto px-4 mt-16 pt-8 border-t border-white/10 text-center text-xs text-gray-500 space-y-2">
+    <p>© 2026 Primela Rose (<a href="/" class="text-rose-400 hover:underline">primelarose.com</a>) • <a href="/about/" class="text-gray-400 hover:underline">About</a> • <a href="/blog/" class="text-gray-400 hover:underline">Archive</a> • <a href="/privacy/" class="text-gray-400 hover:underline">Privacy &amp; AI Disclosure</a></p>
+    <p class="text-[11px] text-gray-500">Primela Rose is an original virtual artist &amp; AI-assisted fashion/music creative project.</p>
+  </footer>
+</body>
+</html>
