@@ -1,6 +1,6 @@
 {
   "counts": {
-    "web-ai": 15,
+    "web-ai": 16,
     "image-lookbook": 12,
     "video-watch": 18,
     "news-discover": 0
@@ -275,6 +275,12 @@
       "mp4": null,
       "poster": null,
       "title": "Split-Dyed Hair & Heterochromia Anime Eyes IRL: 4K Cinnamoroll Coquette Wallpaper & Video Set"
+    },
+    "primela-rose-official-songs-discography-spotify-apple-music-2026": {
+      "surface": "web-ai",
+      "mp4": null,
+      "poster": null,
+      "title": "Primela Rose Official Songs & Discography (2026): All 12 Singles on Spotify, Apple Music & YouTube Music"
     }
   },
   "mp4_to_watch_slug": {

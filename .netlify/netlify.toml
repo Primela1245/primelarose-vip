@@ -29,7 +29,7 @@ for = "/*"
 
 [headers.values]
 X-Frame-Options = "SAMEORIGIN"
-X-Robots-Tag = "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+X-Robots-Tag = "max-image-preview:large, max-snippet:-1, max-video-preview:-1"
 X-XSS-Protection = "1; mode=block"
 X-Content-Type-Options = "nosniff"
 Referrer-Policy = "no-referrer-when-downgrade"
@@ -39,7 +39,7 @@ for = "/assets/*"
 
 [headers.values]
 Cache-Control = "public, max-age=31536000, immutable"
-X-Robots-Tag = "index, follow, max-image-preview:large, max-video-preview:-1"
+X-Robots-Tag = "max-image-preview:large, max-video-preview:-1"
 Access-Control-Allow-Origin = "*"
 
 [[redirects]]
