@@ -1,6 +1,6 @@
 {
   "counts": {
-    "web-ai": 16,
+    "web-ai": 17,
     "image-lookbook": 12,
     "video-watch": 18,
     "news-discover": 0
@@ -281,6 +281,13 @@
       "mp4": null,
       "poster": null,
       "title": "Primela Rose Official Songs & Discography (2026): All 12 Singles on Spotify, Apple Music & YouTube Music"
+    },
+    "how-virtual-singers-and-ai-vocalists-shaped-anime-music-covers-2026": {
+      "surface": "web-ai",
+      "title": "How Virtual Singers & AI Vocalists Shaped Anime Music Covers in 2026",
+      "description": "Inside the 2026 surge of anime music covers and virtual pop vocalists: how independent studios bridge Oshi no Ko, Re:ZERO, Madoka Magica, and Cyberpunk soundscapes with ComfyUI InfiniteTalk lip-sync and lossless studio mastering heading into Winter 2027.",
+      "image": "https://primelarose.com/assets/media/discover/anime-music-covers-virtual-singers-2026-discover-16x9.jpg",
+      "date": "2026-12-25"
     }
   },
   "mp4_to_watch_slug": {
