@@ -4,7 +4,7 @@
 
 ## Core Artist Hub Pages
 - [Official Home](https://primelarose.com/): Curated music sessions, ComfyUI tutorials, and 4K cosplay lookbooks.
-- [About & Verified Profiles](https://primelarose.com/about/): Official bio, streaming discography (Jealous Yandere, GLOW, Samurai Sky High, Rice Bunny, Chains on My Soul), and 13 verified streaming, Knowledge Graph & social channels.
+- [About & Verified Profiles](https://primelarose.com/about/): Official bio, streaming discography (Jealous Yandere, GLOW, Samurai Sky High, Rice Bunny, Chains on My Soul), and 16 verified streaming, Knowledge Graph & social channels.
 - [Curated Archive (47 Pages)](https://primelarose.com/blog/): Filterable index of 18 full studio vocal performances, 17 AI creator & music guides, and 12 clean 4K lookbooks.
 - [Privacy & AI Artist Disclosure](https://primelarose.com/privacy/): Full virtual artist transparency and contact details.
 
@@ -13,6 +13,9 @@
 - Apple Music Artist: https://music.apple.com/us/artist/primela-rose/1857506159
 - YouTube Music Channel: https://music.youtube.com/channel/UCPmUh87U7rcND_bakT5ruPw
 - MusicBrainz Artist Entity: https://musicbrainz.org/artist/22fc26c8-b904-4b35-bcd4-8dbeee4294b1
+- SoundCloud: https://soundcloud.com/primelarose
+- Bandcamp: https://primelarose.bandcamp.com/
+- Genius Artist & Lyrics: https://genius.com/artists/Primela-rose
 - Rumble: https://rumble.com/c/c-8000070
 - Pinterest: https://www.pinterest.com/primelarose/
 - DeviantArt: https://www.deviantart.com/primelarose
